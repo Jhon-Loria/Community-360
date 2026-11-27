@@ -1,0 +1,4514 @@
+[
+  {
+    "id_interaccion": "I0001825",
+    "id_usuario": "U000852",
+    "timestamp": "2026-10-28T16:59:03Z",
+    "canal": "Facebook",
+    "tipo": "comentario",
+    "texto": "¿Alguien conoce bandas locales de la región?",
+    "tema": "musica",
+    "sentimiento": 0.86,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Yucatán",
+      "ciudad": "Mérida"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 44,
+    "reacciones_recibidas": 2,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0004013",
+    "id_usuario": "U000176",
+    "timestamp": "2026-10-28T12:00:28Z",
+    "canal": "Instagram",
+    "tipo": "mensaje",
+    "texto": "Qué ganas de que llegue la próxima reunión, ¿ya hay fecha?",
+    "tema": "eventos_convenciones",
+    "sentimiento": 0.23,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "Perú",
+      "estado": "Lima",
+      "ciudad": "Lima"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 58,
+    "reacciones_recibidas": 5,
+    "etiquetas": [
+      "juegos",
+      "reglas",
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0003658",
+    "id_usuario": "U000285",
+    "timestamp": "2026-10-16T22:29:37Z",
+    "canal": "Twitter/X",
+    "tipo": "comentario",
+    "texto": "¿Quién juega esta noche? Armamos sala.",
+    "tema": "videojuegos",
+    "sentimiento": 0.69,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "CDMX",
+      "ciudad": "Ciudad de México"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 38,
+    "reacciones_recibidas": 0,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0000521",
+    "id_usuario": "U000849",
+    "timestamp": "2026-11-06T22:51:00Z",
+    "canal": "Instagram",
+    "tipo": "comentario",
+    "texto": "¿Dónde consiguen buen material para fursuit sin gastar tanto?",
+    "tema": "fursuits",
+    "sentimiento": 0.56,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 61,
+    "reacciones_recibidas": 3,
+    "etiquetas": [
+      "evento",
+      "arte",
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0004553",
+    "id_usuario": "U000828",
+    "timestamp": "2026-10-13T04:45:29Z",
+    "canal": "Facebook",
+    "tipo": "mensaje",
+    "texto": "¿Dónde consiguen buen material para fursuit sin gastar tanto?",
+    "tema": "fursuits",
+    "sentimiento": 0.19,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "Android",
+    "longitud_texto": 61,
+    "reacciones_recibidas": 4,
+    "etiquetas": [
+      "musica"
+    ]
+  },
+  {
+    "id_interaccion": "I0001675",
+    "id_usuario": "U000169",
+    "timestamp": "2026-10-18T02:15:40Z",
+    "canal": "Facebook",
+    "tipo": "mensaje",
+    "texto": "El servidor del juego estuvo caído toda la tarde, qué fastidio.",
+    "tema": "videojuegos",
+    "sentimiento": -0.59,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Veracruz",
+      "ciudad": "Veracruz"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 63,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "aviso",
+      "reglas",
+      "musica"
+    ]
+  },
+  {
+    "id_interaccion": "I0005882",
+    "id_usuario": "U000361",
+    "timestamp": "2026-10-26T06:53:00Z",
+    "canal": "Instagram",
+    "tipo": "mensaje",
+    "texto": "Gracias a los admins por resolver el conflicto rápido.",
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.87,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 1,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0009892",
+    "id_usuario": "U000495",
+    "timestamp": "2026-10-25T23:29:02Z",
+    "canal": "TikTok",
+    "tipo": "respuesta_encuesta",
+    "texto": "Me encantó el arte que compartieron hoy, el estilo es buenísimo.",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.83,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "Escritorio",
+    "longitud_texto": 64,
+    "reacciones_recibidas": 3,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0005926",
+    "id_usuario": "U000259",
+    "timestamp": "2026-11-07T21:14:24Z",
+    "canal": "Telegram",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "eventos_convenciones",
+    "sentimiento": -0.2,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "evento",
+      "reglas",
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0003151",
+    "id_usuario": "U000002",
+    "timestamp": "2026-10-21T13:47:32Z",
+    "canal": "TikTok",
+    "tipo": "mensaje",
+    "texto": "¿Quién juega esta noche? Armamos sala.",
+    "tema": "videojuegos",
+    "sentimiento": 0.61,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 38,
+    "reacciones_recibidas": 2,
+    "etiquetas": [
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0001140",
+    "id_usuario": "U001006",
+    "timestamp": "2026-10-27T12:35:27Z",
+    "canal": "Telegram",
+    "tipo": "comentario",
+    "texto": "¿Quién juega esta noche? Armamos sala.",
+    "tema": "videojuegos",
+    "sentimiento": 0.34,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "iOS",
+    "longitud_texto": 38,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0003734",
+    "id_usuario": "U000329",
+    "timestamp": "2026-10-13T18:58:01Z",
+    "canal": "Telegram",
+    "tipo": "respuesta_encuesta",
+    "texto": "Abro comisiones esta semana, escríbanme por privado.",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.35,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Yucatán",
+      "ciudad": "Mérida"
+    },
+    "dispositivo": "Escritorio",
+    "longitud_texto": 52,
+    "reacciones_recibidas": 7,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0003815",
+    "id_usuario": "U000208",
+    "timestamp": "2026-10-24T15:07:56Z",
+    "canal": "Telegram",
+    "tipo": "respuesta_encuesta",
+    "texto": "Abro comisiones esta semana, escríbanme por privado.",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.68,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 52,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "humor",
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0001655",
+    "id_usuario": "U000477",
+    "timestamp": "2026-10-19T23:08:50Z",
+    "canal": "Twitter/X",
+    "tipo": "mensaje",
+    "texto": "Qué ganas de que llegue la próxima reunión, ¿ya hay fecha?",
+    "tema": "eventos_convenciones",
+    "sentimiento": 0.85,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Guanajuato",
+      "ciudad": "León"
+    },
+    "dispositivo": "Web",
+    "longitud_texto": 58,
+    "reacciones_recibidas": 7,
+    "etiquetas": [
+      "evento",
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0001170",
+    "id_usuario": "U000002",
+    "timestamp": "2026-10-25T16:55:54Z",
+    "canal": "Twitter/X",
+    "tipo": "respuesta_encuesta",
+    "texto": "El servidor del juego estuvo caído toda la tarde, qué fastidio.",
+    "tema": "videojuegos",
+    "sentimiento": -0.64,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "Escritorio",
+    "longitud_texto": 63,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "aviso",
+      "arte",
+      "humor"
+    ]
+  },
+  {
+    "id_interaccion": "I0008752",
+    "id_usuario": "U000002",
+    "timestamp": "2026-10-19T09:35:09Z",
+    "canal": "TikTok",
+    "tipo": "comentario",
+    "texto": "¿Alguien conoce bandas locales de la región?",
+    "tema": "musica",
+    "sentimiento": 0.17,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 44,
+    "reacciones_recibidas": 2,
+    "etiquetas": [
+      "evento",
+      "musica",
+      "reglas"
+    ]
+  },
+  {
+    "id_interaccion": "I0002678",
+    "id_usuario": "U000845",
+    "timestamp": "2026-10-20T01:42:53Z",
+    "canal": "Instagram",
+    "tipo": "mensaje",
+    "texto": "Buen aviso sobre estafas de comisiones, gracias.",
+    "tema": "seguridad_privacidad",
+    "sentimiento": 0.67,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Veracruz",
+      "ciudad": "Veracruz"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 48,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "musica"
+    ]
+  },
+  {
+    "id_interaccion": "I0005314",
+    "id_usuario": "U000678",
+    "timestamp": "2026-10-10T21:46:17Z",
+    "canal": "Twitter/X",
+    "tipo": "comentario",
+    "texto": "Abro comisiones esta semana, escríbanme por privado.",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.65,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 52,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "evento",
+      "humor",
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0003753",
+    "id_usuario": "U000483",
+    "timestamp": "2026-10-30T10:53:48Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "Gracias a los admins por resolver el conflicto rápido.",
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.44,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "humor",
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0003457",
+    "id_usuario": "U000521",
+    "timestamp": "2026-10-25T03:16:42Z",
+    "canal": "Facebook",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "fursuits",
+    "sentimiento": 0.76,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Baja California",
+      "ciudad": "Tijuana"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "evento",
+      "humor",
+      "arte"
+    ]
+  },
+  {
+    "id_interaccion": "I0003484",
+    "id_usuario": "U000483",
+    "timestamp": "2026-10-12T21:37:54Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "Pagué una comisión hace semanas y el artista no responde.",
+    "tema": "arte_comisiones",
+    "sentimiento": -0.77,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 57,
+    "reacciones_recibidas": 3,
+    "etiquetas": [
+      "evento",
+      "reglas"
+    ]
+  },
+  {
+    "id_interaccion": "I0006483",
+    "id_usuario": "U000375",
+    "timestamp": "2026-10-19T19:02:48Z",
+    "canal": "Facebook",
+    "tipo": "mensaje",
+    "texto": "Alguien filtró capturas privadas del grupo, necesitamos más seguridad.",
+    "tema": "seguridad_privacidad",
+    "sentimiento": -0.79,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "CDMX",
+      "ciudad": "Ciudad de México"
+    },
+    "dispositivo": "Web",
+    "longitud_texto": 70,
+    "reacciones_recibidas": 3,
+    "etiquetas": [
+      "aviso",
+      "arte"
+    ]
+  },
+  {
+    "id_interaccion": "I0004340",
+    "id_usuario": "U000997",
+    "timestamp": "2026-10-26T16:59:39Z",
+    "canal": "Facebook",
+    "tipo": "mensaje",
+    "texto": "Me gusta que ahora haya reglas claras en el grupo.",
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.19,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Veracruz",
+      "ciudad": "Veracruz"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 50,
+    "reacciones_recibidas": 3,
+    "etiquetas": [
+      "musica",
+      "aviso",
+      "reglas"
+    ]
+  },
+  {
+    "id_interaccion": "I0009198",
+    "id_usuario": "U000002",
+    "timestamp": "2026-10-26T08:55:11Z",
+    "canal": "Facebook",
+    "tipo": "respuesta_encuesta",
+    "texto": "Les comparto mi playlist para dibujar, está bien chida.",
+    "tema": "musica",
+    "sentimiento": 0.63,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 55,
+    "reacciones_recibidas": 1,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0009578",
+    "id_usuario": "U000285",
+    "timestamp": "2026-10-28T12:23:30Z",
+    "canal": "Telegram",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.42,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "CDMX",
+      "ciudad": "Ciudad de México"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 2,
+    "etiquetas": [
+      "arte",
+      "reglas"
+    ]
+  },
+  {
+    "id_interaccion": "I0002267",
+    "id_usuario": "U001044",
+    "timestamp": "2026-10-16T11:23:13Z",
+    "canal": "Instagram",
+    "tipo": "comentario",
+    "texto": "Gracias a los admins por resolver el conflicto rápido.",
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.77,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Yucatán",
+      "ciudad": "Mérida"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 5,
+    "etiquetas": [
+      "arte",
+      "reglas",
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0001490",
+    "id_usuario": "U000078",
+    "timestamp": "2026-10-31T17:19:51Z",
+    "canal": "Discord",
+    "tipo": "mensaje",
+    "texto": "La última meet estuvo increíble, gracias a quienes organizaron.",
+    "tema": "eventos_convenciones",
+    "sentimiento": 0.94,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Yucatán",
+      "ciudad": "Mérida"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 63,
+    "reacciones_recibidas": 4,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0006917",
+    "id_usuario": "U000641",
+    "timestamp": "2026-10-29T09:50:28Z",
+    "canal": "Telegram",
+    "tipo": "comentario",
+    "texto": "Vi que están usando arte sin dar créditos, eso no está bien.",
+    "tema": "arte_comisiones",
+    "sentimiento": -0.52,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Yucatán",
+      "ciudad": "Mérida"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 60,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0009772",
+    "id_usuario": "U000145",
+    "timestamp": "2026-10-15T18:55:32Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "El lugar de la reunión quedó muy lejos para quienes venimos de otros estados.",
+    "tema": "eventos_convenciones",
+    "sentimiento": -0.79,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "CDMX",
+      "ciudad": "Ciudad de México"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 77,
+    "reacciones_recibidas": 2,
+    "etiquetas": [
+      "evento",
+      "arte"
+    ]
+  },
+  {
+    "id_interaccion": "I0001041",
+    "id_usuario": "U000878",
+    "timestamp": "2026-10-18T21:05:57Z",
+    "canal": "Instagram",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "videojuegos",
+    "sentimiento": 0.65,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Querétaro",
+      "ciudad": "Querétaro"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 5,
+    "etiquetas": [
+      "evento",
+      "musica",
+      "humor"
+    ]
+  },
+  {
+    "id_interaccion": "I0006253",
+    "id_usuario": "U000350",
+    "timestamp": "2026-10-21T05:06:26Z",
+    "canal": "Facebook",
+    "tipo": "comentario",
+    "texto": "Me gusta que ahora haya reglas claras en el grupo.",
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.28,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Yucatán",
+      "ciudad": "Mérida"
+    },
+    "dispositivo": "Escritorio",
+    "longitud_texto": 50,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "juegos",
+      "evento",
+      "arte"
+    ]
+  },
+  {
+    "id_interaccion": "I0008670",
+    "id_usuario": "U000172",
+    "timestamp": "2026-10-14T09:06:54Z",
+    "canal": "Twitter/X",
+    "tipo": "mensaje",
+    "texto": "Recomiendo este RPG indie, tiene temática de animales.",
+    "tema": "videojuegos",
+    "sentimiento": 0.52,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "Colombia",
+      "estado": "Cundinamarca",
+      "ciudad": "Bogotá"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 4,
+    "etiquetas": [
+      "juegos",
+      "arte"
+    ]
+  },
+  {
+    "id_interaccion": "I0001877",
+    "id_usuario": "U000654",
+    "timestamp": "2026-10-23T08:53:52Z",
+    "canal": "Instagram",
+    "tipo": "mensaje",
+    "texto": "Hay demasiado spam en el grupo últimamente.",
+    "tema": "reglas_moderacion",
+    "sentimiento": -0.55,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 43,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "humor"
+    ]
+  },
+  {
+    "id_interaccion": "I0004809",
+    "id_usuario": "U001057",
+    "timestamp": "2026-10-16T10:27:23Z",
+    "canal": "Instagram",
+    "tipo": "mensaje",
+    "texto": "Recomiendo este RPG indie, tiene temática de animales.",
+    "tema": "videojuegos",
+    "sentimiento": 0.46,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 7,
+    "etiquetas": [
+      "evento",
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0000054",
+    "id_usuario": "U000661",
+    "timestamp": "2026-11-02T21:28:51Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "Siento que la moderación tarda mucho en responder.",
+    "tema": "reglas_moderacion",
+    "sentimiento": -0.6,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Puebla",
+      "ciudad": "Puebla"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 50,
+    "reacciones_recibidas": 2,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0001291",
+    "id_usuario": "U000002",
+    "timestamp": "2026-11-08T23:25:39Z",
+    "canal": "Instagram",
+    "tipo": "mensaje",
+    "texto": "Qué ganas de que llegue la próxima reunión, ¿ya hay fecha?",
+    "tema": "eventos_convenciones",
+    "sentimiento": 0.7,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 58,
+    "reacciones_recibidas": 3,
+    "etiquetas": [
+      "evento",
+      "arte",
+      "reglas"
+    ]
+  },
+  {
+    "id_interaccion": "I0001404",
+    "id_usuario": "U000924",
+    "timestamp": "2026-11-06T15:38:28Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "Me gusta que ahora haya reglas claras en el grupo.",
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.66,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Quintana Roo",
+      "ciudad": "Cancún"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 50,
+    "reacciones_recibidas": 2,
+    "etiquetas": [
+      "reglas",
+      "evento",
+      "arte"
+    ]
+  },
+  {
+    "id_interaccion": "I0002061",
+    "id_usuario": "U000259",
+    "timestamp": "2026-10-30T23:46:13Z",
+    "canal": "Telegram",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "arte_comisiones",
+    "sentimiento": 0.55,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 2,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0003471",
+    "id_usuario": "U000103",
+    "timestamp": "2026-11-01T18:24:47Z",
+    "canal": "TikTok",
+    "tipo": "comentario",
+    "texto": "Abro comisiones esta semana, escríbanme por privado.",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.34,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "Argentina",
+      "estado": "Buenos Aires",
+      "ciudad": "Buenos Aires"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 52,
+    "reacciones_recibidas": 0,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0005108",
+    "id_usuario": "U000558",
+    "timestamp": "2026-10-20T22:44:02Z",
+    "canal": "TikTok",
+    "tipo": "comentario",
+    "texto": "¿Recomiendan algún artista para una referencia de fursona?",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.8,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Quintana Roo",
+      "ciudad": "Cancún"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 58,
+    "reacciones_recibidas": 2,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0001050",
+    "id_usuario": "U000002",
+    "timestamp": "2026-11-03T04:02:49Z",
+    "canal": "Telegram",
+    "tipo": "comentario",
+    "texto": "Abro comisiones esta semana, escríbanme por privado.",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.83,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 52,
+    "reacciones_recibidas": 0,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0005540",
+    "id_usuario": "U000150",
+    "timestamp": "2026-10-23T12:56:14Z",
+    "canal": "Facebook",
+    "tipo": "comentario",
+    "texto": "Recuerden no compartir su ubicación exacta en público.",
+    "tema": "seguridad_privacidad",
+    "sentimiento": 0.56,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Veracruz",
+      "ciudad": "Veracruz"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "humor",
+      "musica"
+    ]
+  },
+  {
+    "id_interaccion": "I0003609",
+    "id_usuario": "U000208",
+    "timestamp": "2026-11-07T15:36:37Z",
+    "canal": "Telegram",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "seguridad_privacidad",
+    "sentimiento": 0.8,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "humor",
+      "musica",
+      "reglas"
+    ]
+  },
+  {
+    "id_interaccion": "I0000118",
+    "id_usuario": "U000840",
+    "timestamp": "2026-10-20T13:11:18Z",
+    "canal": "Discord",
+    "tipo": "mensaje",
+    "texto": "Cambiaron la fecha del evento otra vez, así es imposible planear.",
+    "tema": "eventos_convenciones",
+    "sentimiento": -0.89,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 65,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "musica"
+    ]
+  },
+  {
+    "id_interaccion": "I0008424",
+    "id_usuario": "U000659",
+    "timestamp": "2026-10-12T10:57:53Z",
+    "canal": "Facebook",
+    "tipo": "mensaje",
+    "texto": "¿Quién juega esta noche? Armamos sala.",
+    "tema": "videojuegos",
+    "sentimiento": 0.33,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Chihuahua",
+      "ciudad": "Chihuahua"
+    },
+    "dispositivo": "Web",
+    "longitud_texto": 38,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "aviso",
+      "reglas",
+      "humor"
+    ]
+  },
+  {
+    "id_interaccion": "I0009441",
+    "id_usuario": "U000868",
+    "timestamp": "2026-10-26T14:07:43Z",
+    "canal": "Facebook",
+    "tipo": "mensaje",
+    "texto": "¿Alguien va a la convención de este año? Busco con quién compartir hospedaje.",
+    "tema": "eventos_convenciones",
+    "sentimiento": 0.75,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "Android",
+    "longitud_texto": 77,
+    "reacciones_recibidas": 3,
+    "etiquetas": [
+      "musica",
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0007745",
+    "id_usuario": "U000884",
+    "timestamp": "2026-10-22T01:58:07Z",
+    "canal": "Instagram",
+    "tipo": "mensaje",
+    "texto": "Alguien filtró capturas privadas del grupo, necesitamos más seguridad.",
+    "tema": "seguridad_privacidad",
+    "sentimiento": -0.72,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "Escritorio",
+    "longitud_texto": 70,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "musica"
+    ]
+  },
+  {
+    "id_interaccion": "I0003982",
+    "id_usuario": "U000425",
+    "timestamp": "2026-11-08T10:04:56Z",
+    "canal": "Facebook",
+    "tipo": "mensaje",
+    "texto": "Gracias a los admins por resolver el conflicto rápido.",
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.73,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Veracruz",
+      "ciudad": "Veracruz"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "reglas",
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0003120",
+    "id_usuario": "U000257",
+    "timestamp": "2026-10-30T13:15:13Z",
+    "canal": "Facebook",
+    "tipo": "mensaje",
+    "texto": "Me encantó el arte que compartieron hoy, el estilo es buenísimo.",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.41,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Baja California",
+      "ciudad": "Tijuana"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 64,
+    "reacciones_recibidas": 6,
+    "etiquetas": [
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0005805",
+    "id_usuario": "U001007",
+    "timestamp": "2026-10-14T05:07:12Z",
+    "canal": "Discord",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.28,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Yucatán",
+      "ciudad": "Mérida"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "evento"
+    ]
+  },
+  {
+    "id_interaccion": "I0006597",
+    "id_usuario": "U000495",
+    "timestamp": "2026-10-15T00:15:10Z",
+    "canal": "Telegram",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "videojuegos",
+    "sentimiento": 0.79,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "arte",
+      "evento",
+      "humor"
+    ]
+  },
+  {
+    "id_interaccion": "I0003117",
+    "id_usuario": "U000012",
+    "timestamp": "2026-11-04T18:11:17Z",
+    "canal": "Facebook",
+    "tipo": "mensaje",
+    "texto": "Gracias a los admins por resolver el conflicto rápido.",
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.28,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Quintana Roo",
+      "ciudad": "Cancún"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 2,
+    "etiquetas": [
+      "arte"
+    ]
+  },
+  {
+    "id_interaccion": "I0002297",
+    "id_usuario": "U000124",
+    "timestamp": "2026-11-04T02:28:43Z",
+    "canal": "Twitter/X",
+    "tipo": "mensaje",
+    "texto": "¿Alguien va a la convención de este año? Busco con quién compartir hospedaje.",
+    "tema": "eventos_convenciones",
+    "sentimiento": 0.47,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Puebla",
+      "ciudad": "Puebla"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 77,
+    "reacciones_recibidas": 0,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0007261",
+    "id_usuario": "U000678",
+    "timestamp": "2026-11-03T20:26:27Z",
+    "canal": "Facebook",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "memes_humor",
+    "sentimiento": 0.18,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "humor",
+      "reglas"
+    ]
+  },
+  {
+    "id_interaccion": "I0007887",
+    "id_usuario": "U000507",
+    "timestamp": "2026-11-08T23:50:15Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "Gracias a los admins por resolver el conflicto rápido.",
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.65,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Quintana Roo",
+      "ciudad": "Cancún"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 0,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0006210",
+    "id_usuario": "U000660",
+    "timestamp": "2026-10-30T23:12:18Z",
+    "canal": "Facebook",
+    "tipo": "respuesta_encuesta",
+    "texto": "Qué ganas de que llegue la próxima reunión, ¿ya hay fecha?",
+    "tema": "eventos_convenciones",
+    "sentimiento": 0.61,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Querétaro",
+      "ciudad": "Querétaro"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 58,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "evento"
+    ]
+  },
+  {
+    "id_interaccion": "I0007455",
+    "id_usuario": "U000139",
+    "timestamp": "2026-10-21T20:56:56Z",
+    "canal": "Twitter/X",
+    "tipo": "mensaje",
+    "texto": "Me gusta que ahora haya reglas claras en el grupo.",
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.46,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "Android",
+    "longitud_texto": 50,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "evento"
+    ]
+  },
+  {
+    "id_interaccion": "I0009106",
+    "id_usuario": "U000924",
+    "timestamp": "2026-10-31T14:40:30Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "¿Dónde consiguen buen material para fursuit sin gastar tanto?",
+    "tema": "fursuits",
+    "sentimiento": 0.41,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Quintana Roo",
+      "ciudad": "Cancún"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 61,
+    "reacciones_recibidas": 5,
+    "etiquetas": [
+      "reglas",
+      "aviso",
+      "humor"
+    ]
+  },
+  {
+    "id_interaccion": "I0000822",
+    "id_usuario": "U000483",
+    "timestamp": "2026-10-19T07:45:51Z",
+    "canal": "Facebook",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "musica",
+    "sentimiento": 0.37,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 2,
+    "etiquetas": [
+      "humor",
+      "reglas",
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0007812",
+    "id_usuario": "U000865",
+    "timestamp": "2026-10-25T10:40:30Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "Hay demasiado spam en el grupo últimamente.",
+    "tema": "reglas_moderacion",
+    "sentimiento": -0.88,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "CDMX",
+      "ciudad": "Ciudad de México"
+    },
+    "dispositivo": "Escritorio",
+    "longitud_texto": 43,
+    "reacciones_recibidas": 3,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0009750",
+    "id_usuario": "U000145",
+    "timestamp": "2026-10-17T17:18:44Z",
+    "canal": "Telegram",
+    "tipo": "comentario",
+    "texto": "Gracias a los admins por resolver el conflicto rápido.",
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.8,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "CDMX",
+      "ciudad": "Ciudad de México"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 0,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0009486",
+    "id_usuario": "U000169",
+    "timestamp": "2026-10-23T18:47:47Z",
+    "canal": "Facebook",
+    "tipo": "mensaje",
+    "texto": "Hay demasiado spam en el grupo últimamente.",
+    "tema": "reglas_moderacion",
+    "sentimiento": -0.29,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Veracruz",
+      "ciudad": "Veracruz"
+    },
+    "dispositivo": "Web",
+    "longitud_texto": 43,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "arte",
+      "evento"
+    ]
+  },
+  {
+    "id_interaccion": "I0006869",
+    "id_usuario": "U000581",
+    "timestamp": "2026-11-05T16:46:51Z",
+    "canal": "TikTok",
+    "tipo": "mensaje",
+    "texto": "Qué ganas de que llegue la próxima reunión, ¿ya hay fecha?",
+    "tema": "eventos_convenciones",
+    "sentimiento": 0.51,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "CDMX",
+      "ciudad": "Ciudad de México"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 58,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "evento",
+      "musica"
+    ]
+  },
+  {
+    "id_interaccion": "I0004273",
+    "id_usuario": "U000483",
+    "timestamp": "2026-11-05T17:42:54Z",
+    "canal": "Telegram",
+    "tipo": "comentario",
+    "texto": "El servidor del juego estuvo caído toda la tarde, qué fastidio.",
+    "tema": "videojuegos",
+    "sentimiento": -0.46,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 63,
+    "reacciones_recibidas": 6,
+    "etiquetas": [
+      "reglas",
+      "aviso",
+      "musica"
+    ]
+  },
+  {
+    "id_interaccion": "I0005148",
+    "id_usuario": "U000169",
+    "timestamp": "2026-10-16T16:02:15Z",
+    "canal": "Telegram",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "videojuegos",
+    "sentimiento": 0.6,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Veracruz",
+      "ciudad": "Veracruz"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "musica"
+    ]
+  },
+  {
+    "id_interaccion": "I0006485",
+    "id_usuario": "U000440",
+    "timestamp": "2026-11-07T22:17:20Z",
+    "canal": "Telegram",
+    "tipo": "comentario",
+    "texto": "Me encantó el arte que compartieron hoy, el estilo es buenísimo.",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.27,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "CDMX",
+      "ciudad": "Ciudad de México"
+    },
+    "dispositivo": "Escritorio",
+    "longitud_texto": 64,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "reglas",
+      "evento"
+    ]
+  },
+  {
+    "id_interaccion": "I0001639",
+    "id_usuario": "U000642",
+    "timestamp": "2026-10-16T12:58:09Z",
+    "canal": "Facebook",
+    "tipo": "mensaje",
+    "texto": "Me gusta que ahora haya reglas claras en el grupo.",
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.18,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Yucatán",
+      "ciudad": "Mérida"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 50,
+    "reacciones_recibidas": 2,
+    "etiquetas": [
+      "juegos",
+      "evento"
+    ]
+  },
+  {
+    "id_interaccion": "I0003493",
+    "id_usuario": "U000213",
+    "timestamp": "2026-10-12T14:35:53Z",
+    "canal": "Twitter/X",
+    "tipo": "comentario",
+    "texto": "La última meet estuvo increíble, gracias a quienes organizaron.",
+    "tema": "eventos_convenciones",
+    "sentimiento": 0.83,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Puebla",
+      "ciudad": "Puebla"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 63,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "aviso",
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0004670",
+    "id_usuario": "U000286",
+    "timestamp": "2026-11-03T22:37:32Z",
+    "canal": "TikTok",
+    "tipo": "respuesta_encuesta",
+    "texto": "¿Recomiendan algún artista para una referencia de fursona?",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.89,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "Colombia",
+      "estado": "Cundinamarca",
+      "ciudad": "Bogotá"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 58,
+    "reacciones_recibidas": 4,
+    "etiquetas": [
+      "arte"
+    ]
+  },
+  {
+    "id_interaccion": "I0000129",
+    "id_usuario": "U000002",
+    "timestamp": "2026-10-10T02:00:45Z",
+    "canal": "Telegram",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "videojuegos",
+    "sentimiento": 0.92,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 7,
+    "etiquetas": [
+      "juegos",
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0009087",
+    "id_usuario": "U000738",
+    "timestamp": "2026-11-07T20:08:28Z",
+    "canal": "Facebook",
+    "tipo": "respuesta_encuesta",
+    "texto": "Recuerden no compartir su ubicación exacta en público.",
+    "tema": "seguridad_privacidad",
+    "sentimiento": 0.76,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Campeche",
+      "ciudad": "Campeche"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 2,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0001892",
+    "id_usuario": "U000868",
+    "timestamp": "2026-10-29T15:36:56Z",
+    "canal": "Instagram",
+    "tipo": "comentario",
+    "texto": "El servidor del juego estuvo caído toda la tarde, qué fastidio.",
+    "tema": "videojuegos",
+    "sentimiento": -0.59,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "Android",
+    "longitud_texto": 63,
+    "reacciones_recibidas": 2,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0001754",
+    "id_usuario": "U000002",
+    "timestamp": "2026-11-07T22:10:09Z",
+    "canal": "Twitter/X",
+    "tipo": "mensaje",
+    "texto": "Les comparto mi playlist para dibujar, está bien chida.",
+    "tema": "musica",
+    "sentimiento": 0.34,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 55,
+    "reacciones_recibidas": 6,
+    "etiquetas": [
+      "arte",
+      "reglas"
+    ]
+  },
+  {
+    "id_interaccion": "I0004463",
+    "id_usuario": "U000759",
+    "timestamp": "2026-10-26T18:13:10Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "¿Dónde consiguen buen material para fursuit sin gastar tanto?",
+    "tema": "fursuits",
+    "sentimiento": 0.83,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Yucatán",
+      "ciudad": "Mérida"
+    },
+    "dispositivo": "Web",
+    "longitud_texto": 61,
+    "reacciones_recibidas": 8,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0004617",
+    "id_usuario": "U000598",
+    "timestamp": "2026-10-15T13:24:55Z",
+    "canal": "Facebook",
+    "tipo": "mensaje",
+    "texto": "La última meet estuvo increíble, gracias a quienes organizaron.",
+    "tema": "eventos_convenciones",
+    "sentimiento": 0.25,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Baja California",
+      "ciudad": "Tijuana"
+    },
+    "dispositivo": "Escritorio",
+    "longitud_texto": 63,
+    "reacciones_recibidas": 7,
+    "etiquetas": [
+      "evento",
+      "reglas",
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0003451",
+    "id_usuario": "U000380",
+    "timestamp": "2026-10-27T09:37:49Z",
+    "canal": "Instagram",
+    "tipo": "rsvp_evento",
+    "texto": "¿Recomiendan algún artista para una referencia de fursona?",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.5,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 58,
+    "reacciones_recibidas": 3,
+    "etiquetas": [
+      "juegos",
+      "reglas"
+    ]
+  },
+  {
+    "id_interaccion": "I0002648",
+    "id_usuario": "U000308",
+    "timestamp": "2026-10-13T20:10:19Z",
+    "canal": "Instagram",
+    "tipo": "mensaje",
+    "texto": "Mejor sticker pack de la semana, sin discusión.",
+    "tema": "memes_humor",
+    "sentimiento": 0.35,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "CDMX",
+      "ciudad": "Ciudad de México"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 47,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "evento",
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0002089",
+    "id_usuario": "U000058",
+    "timestamp": "2026-10-25T01:37:59Z",
+    "canal": "Instagram",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "videojuegos",
+    "sentimiento": 0.33,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "CDMX",
+      "ciudad": "Ciudad de México"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 3,
+    "etiquetas": [
+      "musica",
+      "arte",
+      "humor"
+    ]
+  },
+  {
+    "id_interaccion": "I0002663",
+    "id_usuario": "U000235",
+    "timestamp": "2026-11-02T01:36:08Z",
+    "canal": "Facebook",
+    "tipo": "respuesta_encuesta",
+    "texto": "Pagué una comisión hace semanas y el artista no responde.",
+    "tema": "arte_comisiones",
+    "sentimiento": -0.81,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Veracruz",
+      "ciudad": "Veracruz"
+    },
+    "dispositivo": "Escritorio",
+    "longitud_texto": 57,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0002939",
+    "id_usuario": "U000036",
+    "timestamp": "2026-10-22T16:56:28Z",
+    "canal": "Telegram",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "arte_comisiones",
+    "sentimiento": 0.27,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "Android",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 5,
+    "etiquetas": [
+      "humor",
+      "musica"
+    ]
+  },
+  {
+    "id_interaccion": "I0005443",
+    "id_usuario": "U001012",
+    "timestamp": "2026-10-26T20:34:44Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "Gracias a los admins por resolver el conflicto rápido.",
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.56,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Querétaro",
+      "ciudad": "Querétaro"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 5,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0006746",
+    "id_usuario": "U000840",
+    "timestamp": "2026-10-27T11:07:12Z",
+    "canal": "Twitter/X",
+    "tipo": "mensaje",
+    "texto": "¿Recomiendan algún artista para una referencia de fursona?",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.39,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 58,
+    "reacciones_recibidas": 12,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0001772",
+    "id_usuario": "U000187",
+    "timestamp": "2026-10-12T13:48:59Z",
+    "canal": "Instagram",
+    "tipo": "mensaje",
+    "texto": "Pagué una comisión hace semanas y el artista no responde.",
+    "tema": "arte_comisiones",
+    "sentimiento": -0.47,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Tabasco",
+      "ciudad": "Villahermosa"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 57,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "arte",
+      "evento",
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0000635",
+    "id_usuario": "U000866",
+    "timestamp": "2026-10-18T05:58:51Z",
+    "canal": "Instagram",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "fursuits",
+    "sentimiento": 0.34,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Puebla",
+      "ciudad": "Puebla"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 4,
+    "etiquetas": [
+      "evento"
+    ]
+  },
+  {
+    "id_interaccion": "I0005001",
+    "id_usuario": "U000495",
+    "timestamp": "2026-10-15T23:53:10Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "¿Alguien va a la convención de este año? Busco con quién compartir hospedaje.",
+    "tema": "eventos_convenciones",
+    "sentimiento": 0.91,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 77,
+    "reacciones_recibidas": 0,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0003729",
+    "id_usuario": "U000944",
+    "timestamp": "2026-11-05T15:53:49Z",
+    "canal": "Facebook",
+    "tipo": "comentario",
+    "texto": "Vi que están usando arte sin dar créditos, eso no está bien.",
+    "tema": "arte_comisiones",
+    "sentimiento": -0.76,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 60,
+    "reacciones_recibidas": 9,
+    "etiquetas": [
+      "evento"
+    ]
+  },
+  {
+    "id_interaccion": "I0005379",
+    "id_usuario": "U000493",
+    "timestamp": "2026-10-14T05:56:25Z",
+    "canal": "Discord",
+    "tipo": "comentario",
+    "texto": "Gracias a los admins por resolver el conflicto rápido.",
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.65,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Puebla",
+      "ciudad": "Puebla"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0001138",
+    "id_usuario": "U000917",
+    "timestamp": "2026-10-25T16:55:38Z",
+    "canal": "Telegram",
+    "tipo": "comentario",
+    "texto": "Qué ganas de que llegue la próxima reunión, ¿ya hay fecha?",
+    "tema": "eventos_convenciones",
+    "sentimiento": 0.37,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Yucatán",
+      "ciudad": "Mérida"
+    },
+    "dispositivo": "Escritorio",
+    "longitud_texto": 58,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "juegos",
+      "evento"
+    ]
+  },
+  {
+    "id_interaccion": "I0005754",
+    "id_usuario": "U000011",
+    "timestamp": "2026-10-28T01:14:28Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "Abro comisiones esta semana, escríbanme por privado.",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.95,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "Web",
+    "longitud_texto": 52,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "evento",
+      "aviso",
+      "humor"
+    ]
+  },
+  {
+    "id_interaccion": "I0008347",
+    "id_usuario": "U000477",
+    "timestamp": "2026-10-21T02:58:14Z",
+    "canal": "TikTok",
+    "tipo": "mensaje",
+    "texto": "Ese chiste ya está muy gastado, cambien de tema.",
+    "tema": "memes_humor",
+    "sentimiento": -0.63,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Guanajuato",
+      "ciudad": "León"
+    },
+    "dispositivo": "Escritorio",
+    "longitud_texto": 48,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "arte",
+      "musica"
+    ]
+  },
+  {
+    "id_interaccion": "I0001890",
+    "id_usuario": "U000091",
+    "timestamp": "2026-10-27T17:43:35Z",
+    "canal": "Facebook",
+    "tipo": "comentario",
+    "texto": "Buen aviso sobre estafas de comisiones, gracias.",
+    "tema": "seguridad_privacidad",
+    "sentimiento": 0.48,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 48,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "arte",
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0004350",
+    "id_usuario": "U000292",
+    "timestamp": "2026-10-19T10:03:22Z",
+    "canal": "Discord",
+    "tipo": "comentario",
+    "texto": "Recuerden no compartir su ubicación exacta en público.",
+    "tema": "seguridad_privacidad",
+    "sentimiento": 0.61,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "Android",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "humor",
+      "musica"
+    ]
+  },
+  {
+    "id_interaccion": "I0009775",
+    "id_usuario": "U000381",
+    "timestamp": "2026-11-04T03:55:58Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "¿Alguien conoce bandas locales de la región?",
+    "tema": "musica",
+    "sentimiento": 0.64,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "Escritorio",
+    "longitud_texto": 44,
+    "reacciones_recibidas": 4,
+    "etiquetas": [
+      "reglas"
+    ]
+  },
+  {
+    "id_interaccion": "I0007150",
+    "id_usuario": "U000274",
+    "timestamp": "2026-10-16T11:06:04Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "Buen aviso sobre estafas de comisiones, gracias.",
+    "tema": "seguridad_privacidad",
+    "sentimiento": 0.93,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Campeche",
+      "ciudad": "Campeche"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 48,
+    "reacciones_recibidas": 4,
+    "etiquetas": [
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0007145",
+    "id_usuario": "U000039",
+    "timestamp": "2026-10-19T06:59:10Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "Buen aviso sobre estafas de comisiones, gracias.",
+    "tema": "seguridad_privacidad",
+    "sentimiento": 0.42,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "España",
+      "estado": "Comunidad de Madrid",
+      "ciudad": "Madrid"
+    },
+    "dispositivo": "Web",
+    "longitud_texto": 48,
+    "reacciones_recibidas": 5,
+    "etiquetas": [
+      "arte",
+      "reglas"
+    ]
+  },
+  {
+    "id_interaccion": "I0005968",
+    "id_usuario": "U000014",
+    "timestamp": "2026-10-19T08:59:15Z",
+    "canal": "Facebook",
+    "tipo": "respuesta_encuesta",
+    "texto": "Abro comisiones esta semana, escríbanme por privado.",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.68,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "CDMX",
+      "ciudad": "Ciudad de México"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 52,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "humor",
+      "evento"
+    ]
+  },
+  {
+    "id_interaccion": "I0004921",
+    "id_usuario": "U000002",
+    "timestamp": "2026-11-07T01:14:33Z",
+    "canal": "TikTok",
+    "tipo": "mensaje",
+    "texto": "¿Recomiendan algún artista para una referencia de fursona?",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.95,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 58,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "reglas"
+    ]
+  },
+  {
+    "id_interaccion": "I0008309",
+    "id_usuario": "U000820",
+    "timestamp": "2026-10-16T11:39:31Z",
+    "canal": "Instagram",
+    "tipo": "comentario",
+    "texto": "Vi que están usando arte sin dar créditos, eso no está bien.",
+    "tema": "arte_comisiones",
+    "sentimiento": -0.78,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "Colombia",
+      "estado": "Cundinamarca",
+      "ciudad": "Bogotá"
+    },
+    "dispositivo": "Web",
+    "longitud_texto": 60,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "juegos",
+      "arte",
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0005345",
+    "id_usuario": "U000190",
+    "timestamp": "2026-11-04T18:45:43Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "Los fursuits profesionales están carísimos para nuestra región.",
+    "tema": "fursuits",
+    "sentimiento": -0.83,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Veracruz",
+      "ciudad": "Veracruz"
+    },
+    "dispositivo": "Web",
+    "longitud_texto": 63,
+    "reacciones_recibidas": 3,
+    "etiquetas": [
+      "musica",
+      "arte"
+    ]
+  },
+  {
+    "id_interaccion": "I0009325",
+    "id_usuario": "U001045",
+    "timestamp": "2026-10-23T10:19:06Z",
+    "canal": "TikTok",
+    "tipo": "comentario",
+    "texto": "Vi que están usando arte sin dar créditos, eso no está bien.",
+    "tema": "arte_comisiones",
+    "sentimiento": -0.58,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Tabasco",
+      "ciudad": "Villahermosa"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 60,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "humor"
+    ]
+  },
+  {
+    "id_interaccion": "I0004979",
+    "id_usuario": "U000917",
+    "timestamp": "2026-11-04T07:24:21Z",
+    "canal": "Telegram",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "reglas_moderacion",
+    "sentimiento": -0.79,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Yucatán",
+      "ciudad": "Mérida"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 7,
+    "etiquetas": [
+      "evento",
+      "arte"
+    ]
+  },
+  {
+    "id_interaccion": "I0005280",
+    "id_usuario": "U001055",
+    "timestamp": "2026-10-24T14:00:55Z",
+    "canal": "Telegram",
+    "tipo": "respuesta_encuesta",
+    "texto": "Mejor sticker pack de la semana, sin discusión.",
+    "tema": "memes_humor",
+    "sentimiento": 0.86,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Guanajuato",
+      "ciudad": "León"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 47,
+    "reacciones_recibidas": 2,
+    "etiquetas": [
+      "reglas"
+    ]
+  },
+  {
+    "id_interaccion": "I0007619",
+    "id_usuario": "U000483",
+    "timestamp": "2026-10-26T08:57:54Z",
+    "canal": "Facebook",
+    "tipo": "mensaje",
+    "texto": "Terminé mi cabeza de cartón, ¿qué les parece el resultado?",
+    "tema": "fursuits",
+    "sentimiento": 0.9,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 58,
+    "reacciones_recibidas": 1,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0003502",
+    "id_usuario": "U000924",
+    "timestamp": "2026-10-11T17:12:04Z",
+    "canal": "Telegram",
+    "tipo": "comentario",
+    "texto": "El servidor del juego estuvo caído toda la tarde, qué fastidio.",
+    "tema": "videojuegos",
+    "sentimiento": -0.61,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Quintana Roo",
+      "ciudad": "Cancún"
+    },
+    "dispositivo": "Web",
+    "longitud_texto": 63,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "reglas",
+      "evento",
+      "musica"
+    ]
+  },
+  {
+    "id_interaccion": "I0004650",
+    "id_usuario": "U001064",
+    "timestamp": "2026-11-05T03:03:36Z",
+    "canal": "Facebook",
+    "tipo": "rsvp_evento",
+    "texto": "Terminé mi cabeza de cartón, ¿qué les parece el resultado?",
+    "tema": "fursuits",
+    "sentimiento": 0.27,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Quintana Roo",
+      "ciudad": "Cancún"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 58,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "juegos",
+      "humor",
+      "musica"
+    ]
+  },
+  {
+    "id_interaccion": "I0005492",
+    "id_usuario": "U001057",
+    "timestamp": "2026-11-05T02:47:50Z",
+    "canal": "Telegram",
+    "tipo": "comentario",
+    "texto": "Alguien filtró capturas privadas del grupo, necesitamos más seguridad.",
+    "tema": "seguridad_privacidad",
+    "sentimiento": -0.2,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 70,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0005086",
+    "id_usuario": "U000659",
+    "timestamp": "2026-10-26T04:33:04Z",
+    "canal": "TikTok",
+    "tipo": "comentario",
+    "texto": "Pagué una comisión hace semanas y el artista no responde.",
+    "tema": "arte_comisiones",
+    "sentimiento": -0.81,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Chihuahua",
+      "ciudad": "Chihuahua"
+    },
+    "dispositivo": "Escritorio",
+    "longitud_texto": 57,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "arte"
+    ]
+  },
+  {
+    "id_interaccion": "I0000401",
+    "id_usuario": "U000828",
+    "timestamp": "2026-11-03T05:47:37Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "Buen aviso sobre estafas de comisiones, gracias.",
+    "tema": "seguridad_privacidad",
+    "sentimiento": 0.47,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "Escritorio",
+    "longitud_texto": 48,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "arte",
+      "reglas",
+      "musica"
+    ]
+  },
+  {
+    "id_interaccion": "I0000758",
+    "id_usuario": "U000653",
+    "timestamp": "2026-10-19T03:51:29Z",
+    "canal": "Instagram",
+    "tipo": "mensaje",
+    "texto": "Vi que están usando arte sin dar créditos, eso no está bien.",
+    "tema": "arte_comisiones",
+    "sentimiento": -0.69,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Yucatán",
+      "ciudad": "Mérida"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 60,
+    "reacciones_recibidas": 2,
+    "etiquetas": [
+      "arte",
+      "evento"
+    ]
+  },
+  {
+    "id_interaccion": "I0004012",
+    "id_usuario": "U000916",
+    "timestamp": "2026-10-16T11:52:29Z",
+    "canal": "Instagram",
+    "tipo": "mensaje",
+    "texto": "Recuerden no compartir su ubicación exacta en público.",
+    "tema": "seguridad_privacidad",
+    "sentimiento": 0.59,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "Escritorio",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 4,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0003998",
+    "id_usuario": "U001057",
+    "timestamp": "2026-11-06T01:13:20Z",
+    "canal": "Facebook",
+    "tipo": "comentario",
+    "texto": "Les comparto mi playlist para dibujar, está bien chida.",
+    "tema": "musica",
+    "sentimiento": 0.45,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 55,
+    "reacciones_recibidas": 2,
+    "etiquetas": [
+      "musica",
+      "reglas",
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0002418",
+    "id_usuario": "U000003",
+    "timestamp": "2026-10-19T09:07:49Z",
+    "canal": "TikTok",
+    "tipo": "rsvp_evento",
+    "texto": "Me encantó el arte que compartieron hoy, el estilo es buenísimo.",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.23,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "Web",
+    "longitud_texto": 64,
+    "reacciones_recibidas": 8,
+    "etiquetas": [
+      "evento"
+    ]
+  },
+  {
+    "id_interaccion": "I0001747",
+    "id_usuario": "U000667",
+    "timestamp": "2026-11-02T07:59:12Z",
+    "canal": "Telegram",
+    "tipo": "comentario",
+    "texto": "¿Quién juega esta noche? Armamos sala.",
+    "tema": "videojuegos",
+    "sentimiento": 0.48,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Guanajuato",
+      "ciudad": "León"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 38,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "aviso",
+      "evento"
+    ]
+  },
+  {
+    "id_interaccion": "I0006966",
+    "id_usuario": "U000002",
+    "timestamp": "2026-10-26T08:58:44Z",
+    "canal": "Instagram",
+    "tipo": "respuesta_encuesta",
+    "texto": "¿Alguien va a la convención de este año? Busco con quién compartir hospedaje.",
+    "tema": "eventos_convenciones",
+    "sentimiento": 0.32,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 77,
+    "reacciones_recibidas": 2,
+    "etiquetas": [
+      "arte",
+      "evento",
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0003586",
+    "id_usuario": "U000951",
+    "timestamp": "2026-10-10T05:30:32Z",
+    "canal": "Facebook",
+    "tipo": "comentario",
+    "texto": "El servidor del juego estuvo caído toda la tarde, qué fastidio.",
+    "tema": "videojuegos",
+    "sentimiento": -0.89,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Yucatán",
+      "ciudad": "Mérida"
+    },
+    "dispositivo": "Web",
+    "longitud_texto": 63,
+    "reacciones_recibidas": 5,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0002882",
+    "id_usuario": "U000002",
+    "timestamp": "2026-10-13T09:18:27Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "Me encantó el arte que compartieron hoy, el estilo es buenísimo.",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.72,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "Web",
+    "longitud_texto": 64,
+    "reacciones_recibidas": 3,
+    "etiquetas": [
+      "evento",
+      "humor"
+    ]
+  },
+  {
+    "id_interaccion": "I0002185",
+    "id_usuario": "U000578",
+    "timestamp": "2026-10-25T15:19:34Z",
+    "canal": "Twitter/X",
+    "tipo": "mensaje",
+    "texto": "Buen aviso sobre estafas de comisiones, gracias.",
+    "tema": "seguridad_privacidad",
+    "sentimiento": 0.6,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "Android",
+    "longitud_texto": 48,
+    "reacciones_recibidas": 6,
+    "etiquetas": [
+      "aviso",
+      "arte",
+      "reglas"
+    ]
+  },
+  {
+    "id_interaccion": "I0007613",
+    "id_usuario": "U001057",
+    "timestamp": "2026-10-11T18:12:43Z",
+    "canal": "Telegram",
+    "tipo": "comentario",
+    "texto": "Recuerden no compartir su ubicación exacta en público.",
+    "tema": "seguridad_privacidad",
+    "sentimiento": 0.88,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 2,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0009158",
+    "id_usuario": "U001019",
+    "timestamp": "2026-10-11T16:40:26Z",
+    "canal": "Facebook",
+    "tipo": "mensaje",
+    "texto": "La última meet estuvo increíble, gracias a quienes organizaron.",
+    "tema": "eventos_convenciones",
+    "sentimiento": 0.61,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Oaxaca",
+      "ciudad": "Oaxaca"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 63,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "humor",
+      "evento",
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0008977",
+    "id_usuario": "U000053",
+    "timestamp": "2026-10-24T23:39:28Z",
+    "canal": "Facebook",
+    "tipo": "comentario",
+    "texto": "Les comparto mi playlist para dibujar, está bien chida.",
+    "tema": "musica",
+    "sentimiento": 0.53,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "Colombia",
+      "estado": "Cundinamarca",
+      "ciudad": "Bogotá"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 55,
+    "reacciones_recibidas": 3,
+    "etiquetas": [
+      "aviso",
+      "musica"
+    ]
+  },
+  {
+    "id_interaccion": "I0008541",
+    "id_usuario": "U000749",
+    "timestamp": "2026-10-12T22:17:03Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "Abro comisiones esta semana, escríbanme por privado.",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.93,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "Web",
+    "longitud_texto": 52,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0005239",
+    "id_usuario": "U000511",
+    "timestamp": "2026-10-18T19:43:43Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "Gracias a los admins por resolver el conflicto rápido.",
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.21,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "Perú",
+      "estado": "Lima",
+      "ciudad": "Lima"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 3,
+    "etiquetas": [
+      "arte",
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0001321",
+    "id_usuario": "U000801",
+    "timestamp": "2026-10-23T05:32:40Z",
+    "canal": "Facebook",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "reglas_moderacion",
+    "sentimiento": -0.73,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Yucatán",
+      "ciudad": "Mérida"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "humor",
+      "reglas",
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0006813",
+    "id_usuario": "U000169",
+    "timestamp": "2026-10-28T02:20:16Z",
+    "canal": "Telegram",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "fursuits",
+    "sentimiento": -0.89,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Veracruz",
+      "ciudad": "Veracruz"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 11,
+    "etiquetas": [
+      "humor",
+      "aviso",
+      "reglas"
+    ]
+  },
+  {
+    "id_interaccion": "I0006884",
+    "id_usuario": "U000002",
+    "timestamp": "2026-10-24T20:51:40Z",
+    "canal": "Instagram",
+    "tipo": "mensaje",
+    "texto": "Recomiendo este RPG indie, tiene temática de animales.",
+    "tema": "videojuegos",
+    "sentimiento": 0.42,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 0,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0000321",
+    "id_usuario": "U000292",
+    "timestamp": "2026-10-20T08:54:19Z",
+    "canal": "Twitter/X",
+    "tipo": "comentario",
+    "texto": "¿Dónde consiguen buen material para fursuit sin gastar tanto?",
+    "tema": "fursuits",
+    "sentimiento": 0.32,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "iOS",
+    "longitud_texto": 61,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "humor"
+    ]
+  },
+  {
+    "id_interaccion": "I0008948",
+    "id_usuario": "U001037",
+    "timestamp": "2026-10-13T06:03:15Z",
+    "canal": "Facebook",
+    "tipo": "comentario",
+    "texto": "Gracias a los admins por resolver el conflicto rápido.",
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.69,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "Perú",
+      "estado": "Lima",
+      "ciudad": "Lima"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "juegos",
+      "humor"
+    ]
+  },
+  {
+    "id_interaccion": "I0009884",
+    "id_usuario": "U000192",
+    "timestamp": "2026-10-29T00:07:40Z",
+    "canal": "Instagram",
+    "tipo": "mensaje",
+    "texto": "¿Dónde consiguen buen material para fursuit sin gastar tanto?",
+    "tema": "fursuits",
+    "sentimiento": 0.17,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 61,
+    "reacciones_recibidas": 8,
+    "etiquetas": [
+      "aviso",
+      "evento",
+      "humor"
+    ]
+  },
+  {
+    "id_interaccion": "I0000476",
+    "id_usuario": "U000749",
+    "timestamp": "2026-10-10T23:34:05Z",
+    "canal": "Instagram",
+    "tipo": "comentario",
+    "texto": "Me gusta que ahora haya reglas claras en el grupo.",
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.28,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "iOS",
+    "longitud_texto": 50,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "musica",
+      "aviso",
+      "reglas"
+    ]
+  },
+  {
+    "id_interaccion": "I0009698",
+    "id_usuario": "U000186",
+    "timestamp": "2026-10-11T03:25:33Z",
+    "canal": "Discord",
+    "tipo": "mensaje",
+    "texto": "Gracias a los admins por resolver el conflicto rápido.",
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.66,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Quintana Roo",
+      "ciudad": "Cancún"
+    },
+    "dispositivo": "Escritorio",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 8,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0004134",
+    "id_usuario": "U000408",
+    "timestamp": "2026-10-31T09:45:50Z",
+    "canal": "Discord",
+    "tipo": "mensaje",
+    "texto": "¿Alguien va a la convención de este año? Busco con quién compartir hospedaje.",
+    "tema": "eventos_convenciones",
+    "sentimiento": 0.49,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Yucatán",
+      "ciudad": "Mérida"
+    },
+    "dispositivo": "Web",
+    "longitud_texto": 77,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "evento",
+      "arte",
+      "musica"
+    ]
+  },
+  {
+    "id_interaccion": "I0007706",
+    "id_usuario": "U000997",
+    "timestamp": "2026-10-29T03:00:08Z",
+    "canal": "Instagram",
+    "tipo": "comentario",
+    "texto": "Los fursuits profesionales están carísimos para nuestra región.",
+    "tema": "fursuits",
+    "sentimiento": -0.46,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Veracruz",
+      "ciudad": "Veracruz"
+    },
+    "dispositivo": "Escritorio",
+    "longitud_texto": 63,
+    "reacciones_recibidas": 9,
+    "etiquetas": [
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0000660",
+    "id_usuario": "U000423",
+    "timestamp": "2026-11-06T09:49:05Z",
+    "canal": "Discord",
+    "tipo": "respuesta_encuesta",
+    "texto": "Ese chiste ya está muy gastado, cambien de tema.",
+    "tema": "memes_humor",
+    "sentimiento": -0.2,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Quintana Roo",
+      "ciudad": "Cancún"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 48,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "humor"
+    ]
+  },
+  {
+    "id_interaccion": "I0009241",
+    "id_usuario": "U001024",
+    "timestamp": "2026-10-18T21:03:07Z",
+    "canal": "Facebook",
+    "tipo": "rsvp_evento",
+    "texto": "Recomiendo este RPG indie, tiene temática de animales.",
+    "tema": "videojuegos",
+    "sentimiento": 0.68,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "Argentina",
+      "estado": "Buenos Aires",
+      "ciudad": "Buenos Aires"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 7,
+    "etiquetas": [
+      "musica",
+      "humor"
+    ]
+  },
+  {
+    "id_interaccion": "I0006044",
+    "id_usuario": "U000523",
+    "timestamp": "2026-10-25T01:47:14Z",
+    "canal": "Telegram",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "videojuegos",
+    "sentimiento": 0.51,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "Perú",
+      "estado": "Lima",
+      "ciudad": "Lima"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "arte",
+      "evento",
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0002684",
+    "id_usuario": "U000329",
+    "timestamp": "2026-10-11T14:03:37Z",
+    "canal": "Telegram",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "videojuegos",
+    "sentimiento": -0.43,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Yucatán",
+      "ciudad": "Mérida"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 1,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0005097",
+    "id_usuario": "U000924",
+    "timestamp": "2026-10-18T10:32:18Z",
+    "canal": "Instagram",
+    "tipo": "mensaje",
+    "texto": "El servidor del juego estuvo caído toda la tarde, qué fastidio.",
+    "tema": "videojuegos",
+    "sentimiento": -0.69,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Quintana Roo",
+      "ciudad": "Cancún"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 63,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "reglas",
+      "humor",
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0006499",
+    "id_usuario": "U000047",
+    "timestamp": "2026-10-16T11:24:01Z",
+    "canal": "Telegram",
+    "tipo": "comentario",
+    "texto": "¿Dónde consiguen buen material para fursuit sin gastar tanto?",
+    "tema": "fursuits",
+    "sentimiento": 0.79,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Tabasco",
+      "ciudad": "Villahermosa"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 61,
+    "reacciones_recibidas": 2,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0009838",
+    "id_usuario": "U000174",
+    "timestamp": "2026-10-26T17:35:59Z",
+    "canal": "Instagram",
+    "tipo": "mensaje",
+    "texto": "El servidor del juego estuvo caído toda la tarde, qué fastidio.",
+    "tema": "videojuegos",
+    "sentimiento": -0.21,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Yucatán",
+      "ciudad": "Mérida"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 63,
+    "reacciones_recibidas": 3,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0005591",
+    "id_usuario": "U001057",
+    "timestamp": "2026-10-26T22:43:31Z",
+    "canal": "Discord",
+    "tipo": "comentario",
+    "texto": "Vi que están usando arte sin dar créditos, eso no está bien.",
+    "tema": "arte_comisiones",
+    "sentimiento": -0.17,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "Escritorio",
+    "longitud_texto": 60,
+    "reacciones_recibidas": 2,
+    "etiquetas": [
+      "arte",
+      "musica",
+      "humor"
+    ]
+  },
+  {
+    "id_interaccion": "I0000208",
+    "id_usuario": "U001044",
+    "timestamp": "2026-11-02T10:07:22Z",
+    "canal": "Telegram",
+    "tipo": "respuesta_encuesta",
+    "texto": "Gracias a los admins por resolver el conflicto rápido.",
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.33,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Yucatán",
+      "ciudad": "Mérida"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "arte",
+      "evento"
+    ]
+  },
+  {
+    "id_interaccion": "I0008032",
+    "id_usuario": "U000367",
+    "timestamp": "2026-10-28T18:28:38Z",
+    "canal": "Telegram",
+    "tipo": "comentario",
+    "texto": "Mejor sticker pack de la semana, sin discusión.",
+    "tema": "memes_humor",
+    "sentimiento": 0.86,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Guanajuato",
+      "ciudad": "León"
+    },
+    "dispositivo": "Web",
+    "longitud_texto": 47,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "reglas"
+    ]
+  },
+  {
+    "id_interaccion": "I0004426",
+    "id_usuario": "U000258",
+    "timestamp": "2026-10-29T08:09:18Z",
+    "canal": "Twitter/X",
+    "tipo": "respuesta_encuesta",
+    "texto": "Les comparto mi playlist para dibujar, está bien chida.",
+    "tema": "musica",
+    "sentimiento": 0.57,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 55,
+    "reacciones_recibidas": 2,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0004398",
+    "id_usuario": "U000702",
+    "timestamp": "2026-10-23T15:42:42Z",
+    "canal": "Discord",
+    "tipo": "respuesta_encuesta",
+    "texto": "¿Recomiendan algún artista para una referencia de fursona?",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.27,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "CDMX",
+      "ciudad": "Ciudad de México"
+    },
+    "dispositivo": "Web",
+    "longitud_texto": 58,
+    "reacciones_recibidas": 1,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0010000",
+    "id_usuario": "U001055",
+    "timestamp": "2026-10-13T11:47:07Z",
+    "canal": "TikTok",
+    "tipo": "comentario",
+    "texto": "Cambiaron la fecha del evento otra vez, así es imposible planear.",
+    "tema": "eventos_convenciones",
+    "sentimiento": -0.44,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Guanajuato",
+      "ciudad": "León"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 65,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "arte",
+      "humor",
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0009107",
+    "id_usuario": "U000971",
+    "timestamp": "2026-10-22T11:37:58Z",
+    "canal": "Telegram",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "eventos_convenciones",
+    "sentimiento": 0.84,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "CDMX",
+      "ciudad": "Ciudad de México"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 3,
+    "etiquetas": [
+      "musica",
+      "evento",
+      "humor"
+    ]
+  },
+  {
+    "id_interaccion": "I0008465",
+    "id_usuario": "U000012",
+    "timestamp": "2026-10-12T17:30:53Z",
+    "canal": "Instagram",
+    "tipo": "mensaje",
+    "texto": "Este meme me representa completamente jajaja.",
+    "tema": "memes_humor",
+    "sentimiento": 0.59,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Quintana Roo",
+      "ciudad": "Cancún"
+    },
+    "dispositivo": "Escritorio",
+    "longitud_texto": 45,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "aviso",
+      "arte"
+    ]
+  },
+  {
+    "id_interaccion": "I0009097",
+    "id_usuario": "U000859",
+    "timestamp": "2026-10-25T16:05:13Z",
+    "canal": "TikTok",
+    "tipo": "rsvp_evento",
+    "texto": "Abro comisiones esta semana, escríbanme por privado.",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.95,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "Perú",
+      "estado": "Lima",
+      "ciudad": "Lima"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 52,
+    "reacciones_recibidas": 2,
+    "etiquetas": [
+      "arte"
+    ]
+  },
+  {
+    "id_interaccion": "I0007801",
+    "id_usuario": "U000483",
+    "timestamp": "2026-10-14T13:20:37Z",
+    "canal": "Telegram",
+    "tipo": "comentario",
+    "texto": "El lugar de la reunión quedó muy lejos para quienes venimos de otros estados.",
+    "tema": "eventos_convenciones",
+    "sentimiento": -0.23,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "Escritorio",
+    "longitud_texto": 77,
+    "reacciones_recibidas": 4,
+    "etiquetas": [
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0005017",
+    "id_usuario": "U000112",
+    "timestamp": "2026-11-06T08:02:33Z",
+    "canal": "Facebook",
+    "tipo": "mensaje",
+    "texto": "Vi que están usando arte sin dar créditos, eso no está bien.",
+    "tema": "arte_comisiones",
+    "sentimiento": -0.23,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "Android",
+    "longitud_texto": 60,
+    "reacciones_recibidas": 3,
+    "etiquetas": [
+      "arte"
+    ]
+  },
+  {
+    "id_interaccion": "I0006047",
+    "id_usuario": "U000144",
+    "timestamp": "2026-11-03T11:50:33Z",
+    "canal": "Facebook",
+    "tipo": "respuesta_encuesta",
+    "texto": "Abro comisiones esta semana, escríbanme por privado.",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.81,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Veracruz",
+      "ciudad": "Veracruz"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 52,
+    "reacciones_recibidas": 2,
+    "etiquetas": [
+      "humor"
+    ]
+  },
+  {
+    "id_interaccion": "I0009069",
+    "id_usuario": "U000659",
+    "timestamp": "2026-10-11T08:28:50Z",
+    "canal": "TikTok",
+    "tipo": "mensaje",
+    "texto": "Cambiaron la fecha del evento otra vez, así es imposible planear.",
+    "tema": "eventos_convenciones",
+    "sentimiento": -0.6,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Chihuahua",
+      "ciudad": "Chihuahua"
+    },
+    "dispositivo": "Escritorio",
+    "longitud_texto": 65,
+    "reacciones_recibidas": 4,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0008699",
+    "id_usuario": "U001000",
+    "timestamp": "2026-10-16T09:57:07Z",
+    "canal": "Twitter/X",
+    "tipo": "mensaje",
+    "texto": "¿Alguien conoce bandas locales de la región?",
+    "tema": "musica",
+    "sentimiento": 0.31,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "CDMX",
+      "ciudad": "Ciudad de México"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 44,
+    "reacciones_recibidas": 11,
+    "etiquetas": [
+      "reglas"
+    ]
+  },
+  {
+    "id_interaccion": "I0003778",
+    "id_usuario": "U000865",
+    "timestamp": "2026-10-26T06:13:41Z",
+    "canal": "TikTok",
+    "tipo": "comentario",
+    "texto": "Me gusta que ahora haya reglas claras en el grupo.",
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.49,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "CDMX",
+      "ciudad": "Ciudad de México"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 50,
+    "reacciones_recibidas": 3,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0003156",
+    "id_usuario": "U000108",
+    "timestamp": "2026-10-18T12:22:57Z",
+    "canal": "Twitter/X",
+    "tipo": "mensaje",
+    "texto": "La última meet estuvo increíble, gracias a quienes organizaron.",
+    "tema": "eventos_convenciones",
+    "sentimiento": 0.83,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "Perú",
+      "estado": "Lima",
+      "ciudad": "Lima"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 63,
+    "reacciones_recibidas": 1,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0005170",
+    "id_usuario": "U000002",
+    "timestamp": "2026-10-18T06:50:45Z",
+    "canal": "TikTok",
+    "tipo": "comentario",
+    "texto": "El servidor del juego estuvo caído toda la tarde, qué fastidio.",
+    "tema": "videojuegos",
+    "sentimiento": -0.59,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 63,
+    "reacciones_recibidas": 5,
+    "etiquetas": [
+      "humor",
+      "evento"
+    ]
+  },
+  {
+    "id_interaccion": "I0003139",
+    "id_usuario": "U000228",
+    "timestamp": "2026-10-20T06:39:05Z",
+    "canal": "Twitter/X",
+    "tipo": "mensaje",
+    "texto": "¿Alguien conoce bandas locales de la región?",
+    "tema": "musica",
+    "sentimiento": 0.84,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "iOS",
+    "longitud_texto": 44,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0003546",
+    "id_usuario": "U000717",
+    "timestamp": "2026-11-07T04:37:31Z",
+    "canal": "Twitter/X",
+    "tipo": "mensaje",
+    "texto": "Qué ganas de que llegue la próxima reunión, ¿ya hay fecha?",
+    "tema": "eventos_convenciones",
+    "sentimiento": 0.32,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Yucatán",
+      "ciudad": "Mérida"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 58,
+    "reacciones_recibidas": 2,
+    "etiquetas": [
+      "musica",
+      "arte",
+      "evento"
+    ]
+  },
+  {
+    "id_interaccion": "I0009778",
+    "id_usuario": "U000267",
+    "timestamp": "2026-10-22T10:48:41Z",
+    "canal": "Facebook",
+    "tipo": "rsvp_evento",
+    "texto": "Este meme me representa completamente jajaja.",
+    "tema": "memes_humor",
+    "sentimiento": 0.8,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "Colombia",
+      "estado": "Cundinamarca",
+      "ciudad": "Bogotá"
+    },
+    "dispositivo": "Escritorio",
+    "longitud_texto": 45,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "evento"
+    ]
+  },
+  {
+    "id_interaccion": "I0001648",
+    "id_usuario": "U000948",
+    "timestamp": "2026-11-02T18:58:21Z",
+    "canal": "Facebook",
+    "tipo": "mensaje",
+    "texto": "El lugar de la reunión quedó muy lejos para quienes venimos de otros estados.",
+    "tema": "eventos_convenciones",
+    "sentimiento": -0.86,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Yucatán",
+      "ciudad": "Mérida"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 77,
+    "reacciones_recibidas": 0,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0000232",
+    "id_usuario": "U000621",
+    "timestamp": "2026-10-31T04:03:17Z",
+    "canal": "TikTok",
+    "tipo": "comentario",
+    "texto": "Qué ganas de que llegue la próxima reunión, ¿ya hay fecha?",
+    "tema": "eventos_convenciones",
+    "sentimiento": 0.89,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 58,
+    "reacciones_recibidas": 9,
+    "etiquetas": [
+      "musica",
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0004659",
+    "id_usuario": "U000015",
+    "timestamp": "2026-11-02T02:16:36Z",
+    "canal": "TikTok",
+    "tipo": "mensaje",
+    "texto": "¿Quién juega esta noche? Armamos sala.",
+    "tema": "videojuegos",
+    "sentimiento": 0.29,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Tabasco",
+      "ciudad": "Villahermosa"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 38,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0007691",
+    "id_usuario": "U000849",
+    "timestamp": "2026-11-06T23:37:23Z",
+    "canal": "Telegram",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "arte_comisiones",
+    "sentimiento": -0.36,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "arte",
+      "musica",
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0000842",
+    "id_usuario": "U000436",
+    "timestamp": "2026-10-23T04:43:04Z",
+    "canal": "Telegram",
+    "tipo": "respuesta_encuesta",
+    "texto": "Gracias a los admins por resolver el conflicto rápido.",
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.63,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Yucatán",
+      "ciudad": "Mérida"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "evento"
+    ]
+  },
+  {
+    "id_interaccion": "I0002486",
+    "id_usuario": "U000152",
+    "timestamp": "2026-10-30T03:14:38Z",
+    "canal": "Telegram",
+    "tipo": "respuesta_encuesta",
+    "texto": "El servidor del juego estuvo caído toda la tarde, qué fastidio.",
+    "tema": "videojuegos",
+    "sentimiento": -0.53,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Tabasco",
+      "ciudad": "Villahermosa"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 63,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "evento"
+    ]
+  },
+  {
+    "id_interaccion": "I0002445",
+    "id_usuario": "U000154",
+    "timestamp": "2026-10-14T02:11:31Z",
+    "canal": "Facebook",
+    "tipo": "mensaje",
+    "texto": "Recuerden no compartir su ubicación exacta en público.",
+    "tema": "seguridad_privacidad",
+    "sentimiento": 0.92,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "Android",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 0,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0009144",
+    "id_usuario": "U000211",
+    "timestamp": "2026-10-13T12:49:16Z",
+    "canal": "Discord",
+    "tipo": "comentario",
+    "texto": "¿Alguien conoce bandas locales de la región?",
+    "tema": "musica",
+    "sentimiento": 0.51,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "Web",
+    "longitud_texto": 44,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "aviso",
+      "juegos",
+      "humor"
+    ]
+  },
+  {
+    "id_interaccion": "I0007382",
+    "id_usuario": "U000865",
+    "timestamp": "2026-10-12T16:28:44Z",
+    "canal": "Facebook",
+    "tipo": "mensaje",
+    "texto": "¿Alguien va a la convención de este año? Busco con quién compartir hospedaje.",
+    "tema": "eventos_convenciones",
+    "sentimiento": 0.75,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "CDMX",
+      "ciudad": "Ciudad de México"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 77,
+    "reacciones_recibidas": 2,
+    "etiquetas": [
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0004872",
+    "id_usuario": "U000691",
+    "timestamp": "2026-10-19T11:41:02Z",
+    "canal": "Telegram",
+    "tipo": "comentario",
+    "texto": "Me encantó el arte que compartieron hoy, el estilo es buenísimo.",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.67,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "Android",
+    "longitud_texto": 64,
+    "reacciones_recibidas": 6,
+    "etiquetas": [
+      "evento",
+      "arte"
+    ]
+  },
+  {
+    "id_interaccion": "I0003405",
+    "id_usuario": "U000257",
+    "timestamp": "2026-10-30T05:03:06Z",
+    "canal": "Discord",
+    "tipo": "mensaje",
+    "texto": "Este meme me representa completamente jajaja.",
+    "tema": "memes_humor",
+    "sentimiento": 0.8,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Baja California",
+      "ciudad": "Tijuana"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 45,
+    "reacciones_recibidas": 6,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0002574",
+    "id_usuario": "U000030",
+    "timestamp": "2026-10-20T12:03:33Z",
+    "canal": "Twitter/X",
+    "tipo": "comentario",
+    "texto": "Recuerden no compartir su ubicación exacta en público.",
+    "tema": "seguridad_privacidad",
+    "sentimiento": 0.87,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Yucatán",
+      "ciudad": "Mérida"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "evento",
+      "musica"
+    ]
+  },
+  {
+    "id_interaccion": "I0003930",
+    "id_usuario": "U000849",
+    "timestamp": "2026-11-01T05:36:06Z",
+    "canal": "TikTok",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "seguridad_privacidad",
+    "sentimiento": 0.45,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 14,
+    "etiquetas": [
+      "juegos",
+      "humor",
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0002848",
+    "id_usuario": "U001057",
+    "timestamp": "2026-11-08T03:38:44Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "¿Quién juega esta noche? Armamos sala.",
+    "tema": "videojuegos",
+    "sentimiento": 0.65,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "Escritorio",
+    "longitud_texto": 38,
+    "reacciones_recibidas": 0,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0004772",
+    "id_usuario": "U000787",
+    "timestamp": "2026-10-17T14:15:35Z",
+    "canal": "Facebook",
+    "tipo": "mensaje",
+    "texto": "Recomiendo este RPG indie, tiene temática de animales.",
+    "tema": "videojuegos",
+    "sentimiento": 0.91,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "CDMX",
+      "ciudad": "Ciudad de México"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 1,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0007439",
+    "id_usuario": "U000744",
+    "timestamp": "2026-11-07T19:50:19Z",
+    "canal": "Discord",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.53,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Yucatán",
+      "ciudad": "Mérida"
+    },
+    "dispositivo": "Web",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "reglas",
+      "arte",
+      "evento"
+    ]
+  },
+  {
+    "id_interaccion": "I0003825",
+    "id_usuario": "U000468",
+    "timestamp": "2026-10-17T02:41:30Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "Me encantó el arte que compartieron hoy, el estilo es buenísimo.",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.22,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "Argentina",
+      "estado": "Buenos Aires",
+      "ciudad": "Buenos Aires"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 64,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "humor",
+      "juegos",
+      "reglas"
+    ]
+  },
+  {
+    "id_interaccion": "I0004335",
+    "id_usuario": "U000257",
+    "timestamp": "2026-10-27T21:58:49Z",
+    "canal": "Telegram",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.32,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Baja California",
+      "ciudad": "Tijuana"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 2,
+    "etiquetas": [
+      "humor"
+    ]
+  },
+  {
+    "id_interaccion": "I0004353",
+    "id_usuario": "U000996",
+    "timestamp": "2026-10-18T16:29:40Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "Vi que están usando arte sin dar créditos, eso no está bien.",
+    "tema": "arte_comisiones",
+    "sentimiento": -0.31,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 60,
+    "reacciones_recibidas": 0,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0009326",
+    "id_usuario": "U001062",
+    "timestamp": "2026-11-02T00:46:27Z",
+    "canal": "Facebook",
+    "tipo": "mensaje",
+    "texto": "¿Recomiendan algún artista para una referencia de fursona?",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.45,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "Android",
+    "longitud_texto": 58,
+    "reacciones_recibidas": 16,
+    "etiquetas": [
+      "humor",
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0002038",
+    "id_usuario": "U000002",
+    "timestamp": "2026-10-27T05:41:56Z",
+    "canal": "TikTok",
+    "tipo": "comentario",
+    "texto": "Me gusta que ahora haya reglas claras en el grupo.",
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.77,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 50,
+    "reacciones_recibidas": 4,
+    "etiquetas": [
+      "arte"
+    ]
+  },
+  {
+    "id_interaccion": "I0006595",
+    "id_usuario": "U000361",
+    "timestamp": "2026-10-11T09:54:04Z",
+    "canal": "Facebook",
+    "tipo": "comentario",
+    "texto": "Siento que la moderación tarda mucho en responder.",
+    "tema": "reglas_moderacion",
+    "sentimiento": -0.39,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 50,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "musica",
+      "evento"
+    ]
+  },
+  {
+    "id_interaccion": "I0009799",
+    "id_usuario": "U000002",
+    "timestamp": "2026-10-20T16:30:13Z",
+    "canal": "TikTok",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "videojuegos",
+    "sentimiento": 0.74,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "aviso",
+      "humor",
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0007079",
+    "id_usuario": "U001009",
+    "timestamp": "2026-10-24T10:13:47Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "Abro comisiones esta semana, escríbanme por privado.",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.92,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Yucatán",
+      "ciudad": "Mérida"
+    },
+    "dispositivo": "Web",
+    "longitud_texto": 52,
+    "reacciones_recibidas": 10,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0004103",
+    "id_usuario": "U001055",
+    "timestamp": "2026-10-24T20:34:11Z",
+    "canal": "Facebook",
+    "tipo": "comentario",
+    "texto": "Recomiendo este RPG indie, tiene temática de animales.",
+    "tema": "videojuegos",
+    "sentimiento": 0.71,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Guanajuato",
+      "ciudad": "León"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 3,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0000424",
+    "id_usuario": "U000521",
+    "timestamp": "2026-10-27T10:09:57Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "Este meme me representa completamente jajaja.",
+    "tema": "memes_humor",
+    "sentimiento": 0.25,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Baja California",
+      "ciudad": "Tijuana"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 45,
+    "reacciones_recibidas": 7,
+    "etiquetas": [
+      "humor",
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0009425",
+    "id_usuario": "U000917",
+    "timestamp": "2026-11-05T02:04:51Z",
+    "canal": "Telegram",
+    "tipo": "comentario",
+    "texto": "¿Dónde consiguen buen material para fursuit sin gastar tanto?",
+    "tema": "fursuits",
+    "sentimiento": 0.21,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Yucatán",
+      "ciudad": "Mérida"
+    },
+    "dispositivo": "Web",
+    "longitud_texto": 61,
+    "reacciones_recibidas": 11,
+    "etiquetas": [
+      "juegos",
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0009442",
+    "id_usuario": "U000607",
+    "timestamp": "2026-10-23T17:33:12Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "Me gusta que ahora haya reglas claras en el grupo.",
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.63,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Quintana Roo",
+      "ciudad": "Cancún"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 50,
+    "reacciones_recibidas": 4,
+    "etiquetas": [
+      "humor",
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0007246",
+    "id_usuario": "U001064",
+    "timestamp": "2026-11-02T23:05:05Z",
+    "canal": "Twitter/X",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "musica",
+    "sentimiento": 0.75,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Quintana Roo",
+      "ciudad": "Cancún"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "juegos"
+    ]
+  },
+  {
+    "id_interaccion": "I0005404",
+    "id_usuario": "U000469",
+    "timestamp": "2026-10-20T02:48:38Z",
+    "canal": "Telegram",
+    "tipo": "comentario",
+    "texto": "¿Alguien va a la convención de este año? Busco con quién compartir hospedaje.",
+    "tema": "eventos_convenciones",
+    "sentimiento": 0.9,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "CDMX",
+      "ciudad": "Ciudad de México"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 77,
+    "reacciones_recibidas": 3,
+    "etiquetas": [
+      "arte"
+    ]
+  },
+  {
+    "id_interaccion": "I0008118",
+    "id_usuario": "U000137",
+    "timestamp": "2026-10-24T07:02:47Z",
+    "canal": "Telegram",
+    "tipo": "comentario",
+    "texto": "Vi que están usando arte sin dar créditos, eso no está bien.",
+    "tema": "arte_comisiones",
+    "sentimiento": -0.27,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "Android",
+    "longitud_texto": 60,
+    "reacciones_recibidas": 13,
+    "etiquetas": [
+      "humor",
+      "juegos",
+      "musica"
+    ]
+  },
+  {
+    "id_interaccion": "I0004723",
+    "id_usuario": "U000483",
+    "timestamp": "2026-10-10T16:03:38Z",
+    "canal": "Facebook",
+    "tipo": "mensaje",
+    "texto": "Me gusta que ahora haya reglas claras en el grupo.",
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.51,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 50,
+    "reacciones_recibidas": 3,
+    "etiquetas": [
+      "reglas",
+      "musica",
+      "evento"
+    ]
+  },
+  {
+    "id_interaccion": "I0007452",
+    "id_usuario": "U000914",
+    "timestamp": "2026-10-21T18:57:20Z",
+    "canal": "TikTok",
+    "tipo": "mensaje",
+    "texto": "Hay demasiado spam en el grupo últimamente.",
+    "tema": "reglas_moderacion",
+    "sentimiento": -0.16,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Guanajuato",
+      "ciudad": "León"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 43,
+    "reacciones_recibidas": 4,
+    "etiquetas": [
+      "arte",
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0007942",
+    "id_usuario": "U000827",
+    "timestamp": "2026-11-03T17:34:42Z",
+    "canal": "Telegram",
+    "tipo": "comentario",
+    "texto": "Abro comisiones esta semana, escríbanme por privado.",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.84,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Quintana Roo",
+      "ciudad": "Cancún"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 52,
+    "reacciones_recibidas": 2,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0002595",
+    "id_usuario": "U000568",
+    "timestamp": "2026-10-21T15:10:16Z",
+    "canal": "Facebook",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "arte_comisiones",
+    "sentimiento": 0.82,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "CDMX",
+      "ciudad": "Ciudad de México"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 0,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0006685",
+    "id_usuario": "U000984",
+    "timestamp": "2026-11-05T03:01:19Z",
+    "canal": "Discord",
+    "tipo": "mensaje",
+    "texto": "Me encantó el arte que compartieron hoy, el estilo es buenísimo.",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.37,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Puebla",
+      "ciudad": "Puebla"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 64,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "evento",
+      "humor"
+    ]
+  },
+  {
+    "id_interaccion": "I0007484",
+    "id_usuario": "U000916",
+    "timestamp": "2026-11-06T03:02:05Z",
+    "canal": "Instagram",
+    "tipo": "comentario",
+    "texto": "Qué ganas de que llegue la próxima reunión, ¿ya hay fecha?",
+    "tema": "eventos_convenciones",
+    "sentimiento": 0.71,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "iOS",
+    "longitud_texto": 58,
+    "reacciones_recibidas": 6,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0009032",
+    "id_usuario": "U000924",
+    "timestamp": "2026-11-04T02:49:20Z",
+    "canal": "Facebook",
+    "tipo": "respuesta_encuesta",
+    "texto": "Ese chiste ya está muy gastado, cambien de tema.",
+    "tema": "memes_humor",
+    "sentimiento": -0.83,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Quintana Roo",
+      "ciudad": "Cancún"
+    },
+    "dispositivo": "Web",
+    "longitud_texto": 48,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "juegos",
+      "evento"
+    ]
+  },
+  {
+    "id_interaccion": "I0003123",
+    "id_usuario": "U000231",
+    "timestamp": "2026-10-26T07:24:41Z",
+    "canal": "Facebook",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "arte_comisiones",
+    "sentimiento": 0.44,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Guanajuato",
+      "ciudad": "León"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 9,
+    "etiquetas": [
+      "aviso",
+      "evento"
+    ]
+  },
+  {
+    "id_interaccion": "I0009821",
+    "id_usuario": "U000966",
+    "timestamp": "2026-10-16T10:17:40Z",
+    "canal": "Telegram",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "arte_comisiones",
+    "sentimiento": -0.27,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "Android",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "arte"
+    ]
+  },
+  {
+    "id_interaccion": "I0002237",
+    "id_usuario": "U000916",
+    "timestamp": "2026-10-27T23:28:46Z",
+    "canal": "Facebook",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "memes_humor",
+    "sentimiento": 0.46,
+    "idioma": "es",
+    "ubicacion": null,
+    "dispositivo": "iOS",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 7,
+    "etiquetas": [
+      "humor",
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0008319",
+    "id_usuario": "U000308",
+    "timestamp": "2026-11-01T09:35:47Z",
+    "canal": "Telegram",
+    "tipo": "respuesta_encuesta",
+    "texto": "¿Alguien va a la convención de este año? Busco con quién compartir hospedaje.",
+    "tema": "eventos_convenciones",
+    "sentimiento": 0.48,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "CDMX",
+      "ciudad": "Ciudad de México"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 77,
+    "reacciones_recibidas": 3,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0004635",
+    "id_usuario": "U000483",
+    "timestamp": "2026-10-26T08:43:09Z",
+    "canal": "Telegram",
+    "tipo": "mensaje",
+    "texto": "Ese chiste ya está muy gastado, cambien de tema.",
+    "tema": "memes_humor",
+    "sentimiento": -0.62,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 48,
+    "reacciones_recibidas": 0,
+    "etiquetas": []
+  },
+  {
+    "id_interaccion": "I0008904",
+    "id_usuario": "U000863",
+    "timestamp": "2026-11-08T18:03:58Z",
+    "canal": "Facebook",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "reglas_moderacion",
+    "sentimiento": 0.94,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "CDMX",
+      "ciudad": "Ciudad de México"
+    },
+    "dispositivo": "Web",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 9,
+    "etiquetas": [
+      "arte",
+      "humor"
+    ]
+  },
+  {
+    "id_interaccion": "I0006181",
+    "id_usuario": "U000849",
+    "timestamp": "2026-10-20T22:11:12Z",
+    "canal": "Facebook",
+    "tipo": "mensaje",
+    "texto": "¿Alguien conoce bandas locales de la región?",
+    "tema": "musica",
+    "sentimiento": 0.92,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Nuevo León",
+      "ciudad": "Monterrey"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 44,
+    "reacciones_recibidas": 3,
+    "etiquetas": [
+      "aviso",
+      "humor"
+    ]
+  },
+  {
+    "id_interaccion": "I0003913",
+    "id_usuario": "U000537",
+    "timestamp": "2026-10-10T22:40:46Z",
+    "canal": "Discord",
+    "tipo": "respuesta_encuesta",
+    "texto": "Me encantó el arte que compartieron hoy, el estilo es buenísimo.",
+    "tema": "arte_comisiones",
+    "sentimiento": 0.2,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Querétaro",
+      "ciudad": "Querétaro"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 64,
+    "reacciones_recibidas": 1,
+    "etiquetas": [
+      "juegos",
+      "aviso"
+    ]
+  },
+  {
+    "id_interaccion": "I0000716",
+    "id_usuario": "U000495",
+    "timestamp": "2026-10-24T00:19:48Z",
+    "canal": "TikTok",
+    "tipo": "mensaje",
+    "texto": "Recuerden no compartir su ubicación exacta en público.",
+    "tema": "seguridad_privacidad",
+    "sentimiento": 0.88,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "Android",
+    "longitud_texto": 54,
+    "reacciones_recibidas": 10,
+    "etiquetas": [
+      "musica"
+    ]
+  },
+  {
+    "id_interaccion": "I0002530",
+    "id_usuario": "U000002",
+    "timestamp": "2026-10-26T02:45:33Z",
+    "canal": "Telegram",
+    "tipo": "reaccion",
+    "texto": null,
+    "tema": "arte_comisiones",
+    "sentimiento": 0.23,
+    "idioma": "es",
+    "ubicacion": {
+      "pais": "México",
+      "estado": "Jalisco",
+      "ciudad": "Guadalajara"
+    },
+    "dispositivo": "iOS",
+    "longitud_texto": 0,
+    "reacciones_recibidas": 0,
+    "etiquetas": [
+      "aviso",
+      "arte"
+    ]
+  }
+]

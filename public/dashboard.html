@@ -1,0 +1,2802 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Community 360 · Dashboard Analítico</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    :root {
+      --bg-base: #070b14;
+      --bg-sidebar: #0b1120;
+      --bg-surface: #0f172a;
+      --bg-surface-elevated: #162038;
+      --bg-subtle: #1e293b;
+      --border-subtle: rgba(148, 163, 184, 0.14);
+      --border-strong: rgba(148, 163, 184, 0.28);
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --accent-sky: #38bdf8;
+      --accent-indigo: #818cf8;
+      --accent-emerald: #10b981;
+      --accent-amber: #f59e0b;
+      --accent-rose: #ef4444;
+      --accent-violet: #a78bfa;
+      --shadow-card: 0 10px 30px -10px rgba(0, 0, 0, 0.55);
+      --radius-lg: 14px;
+      --radius-md: 10px;
+      --radius-sm: 6px;
+      --sidebar-width: 296px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background-color: var(--bg-base);
+      background-image:
+        radial-gradient(circle at 18% 0%, rgba(56, 189, 248, 0.08), transparent 38%),
+        radial-gradient(circle at 88% 8%, rgba(129, 140, 248, 0.08), transparent 38%);
+      color: var(--text-primary);
+      min-height: 100vh;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* =========================================================================
+       LAYOUT GENERAL CON BARRA LATERAL (APP SHELL)
+       ========================================================================= */
+    .app-shell {
+      display: flex;
+      min-height: 100vh;
+      width: 100%;
+    }
+
+    .sidebar-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(3, 7, 18, 0.68);
+      backdrop-filter: blur(4px);
+      z-index: 140;
+    }
+
+    .sidebar {
+      width: var(--sidebar-width);
+      flex-shrink: 0;
+      background: linear-gradient(180deg, #0b1222 0%, #080d1a 100%);
+      border-right: 1px solid var(--border-subtle);
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow-y: auto;
+      z-index: 150;
+      display: flex;
+      flex-direction: column;
+      transition: margin-left 0.28s cubic-bezier(0.22, 1, 0.36, 1), transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    body.sidebar-collapsed .sidebar {
+      margin-left: calc(var(--sidebar-width) * -1);
+    }
+
+    .sidebar::-webkit-scrollbar {
+      width: 6px;
+    }
+    .sidebar::-webkit-scrollbar-thumb {
+      background: rgba(148, 163, 184, 0.2);
+      border-radius: 999px;
+    }
+
+    .sidebar-header {
+      padding: 1.05rem 1.15rem;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .sidebar-title {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .sidebar-badge-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.32);
+      color: var(--accent-sky);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .sidebar-title strong {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--text-primary);
+      letter-spacing: -0.01em;
+    }
+
+    .sidebar-title span {
+      display: block;
+      font-size: 0.71rem;
+      color: var(--text-muted);
+    }
+
+    .btn-close-sidebar {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border-subtle);
+      color: var(--text-muted);
+      width: 30px;
+      height: 30px;
+      border-radius: 7px;
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+    }
+
+    .btn-close-sidebar:hover {
+      color: var(--text-primary);
+      border-color: var(--border-strong);
+    }
+
+    .sidebar-body {
+      padding: 1rem 1rem 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.35rem;
+      flex: 1;
+    }
+
+    .sb-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .sb-group-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 0.25rem;
+      margin-bottom: 0.15rem;
+    }
+
+    .sb-group-label {
+      font-size: 0.69rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+    }
+
+    .sb-link-action {
+      background: none;
+      border: none;
+      color: var(--accent-sky);
+      font-size: 0.72rem;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .sb-link-action:hover {
+      text-decoration: underline;
+    }
+
+    /* Botones de Vistas Rápidas en el Sidebar */
+    .sb-view-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      padding: 0.58rem 0.75rem;
+      border-radius: 9px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 0.82rem;
+      font-weight: 500;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.18s ease;
+    }
+
+    .sb-view-btn:hover {
+      background: rgba(30, 41, 59, 0.55);
+      color: var(--text-primary);
+    }
+
+    .sb-view-btn.active {
+      background: linear-gradient(90deg, rgba(56, 189, 248, 0.16), rgba(129, 140, 248, 0.08));
+      border-color: rgba(56, 189, 248, 0.35);
+      color: #f8fafc;
+      font-weight: 600;
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.12);
+    }
+
+    .sb-view-left {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      min-width: 0;
+    }
+
+    .sb-count-pill {
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 0.12rem 0.48rem;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sb-view-btn.active .sb-count-pill {
+      background: rgba(56, 189, 248, 0.2);
+      color: var(--accent-sky);
+      border-color: rgba(56, 189, 248, 0.35);
+    }
+
+    /* Lista Organizadora de Módulos (Visibilidad + Orden ↑↓) */
+    .sb-organizer-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.42rem;
+    }
+
+    .sb-module-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.45rem;
+      padding: 0.48rem 0.6rem;
+      border-radius: 9px;
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid var(--border-subtle);
+      transition: border-color 0.2s ease, opacity 0.2s ease;
+    }
+
+    .sb-module-item:hover {
+      border-color: var(--border-strong);
+    }
+
+    .sb-module-item.muted {
+      opacity: 0.52;
+    }
+
+    .sb-module-info {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .sb-order-num {
+      width: 20px;
+      height: 20px;
+      border-radius: 5px;
+      background: rgba(30, 41, 59, 0.9);
+      color: var(--text-muted);
+      font-size: 0.69rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sb-module-text {
+      min-width: 0;
+    }
+
+    .sb-module-title {
+      display: block;
+      font-size: 0.77rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .sb-module-tag {
+      display: block;
+      font-size: 0.65rem;
+      color: var(--text-muted);
+    }
+
+    .sb-module-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.28rem;
+      flex-shrink: 0;
+    }
+
+    .sb-move-btn {
+      width: 22px;
+      height: 22px;
+      border-radius: 5px;
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      background: rgba(30, 41, 59, 0.65);
+      color: var(--text-secondary);
+      font-size: 0.72rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.15s ease;
+    }
+
+    .sb-move-btn:hover:not(:disabled) {
+      background: rgba(56, 189, 248, 0.2);
+      border-color: rgba(56, 189, 248, 0.45);
+      color: #ffffff;
+    }
+
+    .sb-move-btn:disabled {
+      opacity: 0.25;
+      cursor: not-allowed;
+    }
+
+    .sb-switch {
+      width: 34px;
+      height: 19px;
+      border-radius: 999px;
+      background: #334155;
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      position: relative;
+      cursor: pointer;
+      transition: background 0.2s ease, border-color 0.2s ease;
+      margin-left: 0.15rem;
+      flex-shrink: 0;
+    }
+
+    .sb-switch::after {
+      content: '';
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: #cbd5e1;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .sb-switch[aria-checked="true"] {
+      background: rgba(16, 185, 129, 0.32);
+      border-color: rgba(16, 185, 129, 0.65);
+    }
+
+    .sb-switch[aria-checked="true"]::after {
+      transform: translateX(15px);
+      background: #34d399;
+    }
+
+    /* Selector de densidad de columnas KPI */
+    .sb-density-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.4rem;
+    }
+
+    .sb-density-btn {
+      padding: 0.45rem 0.5rem;
+      border-radius: 8px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(15, 23, 42, 0.65);
+      color: var(--text-muted);
+      font-size: 0.74rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .sb-density-btn.active {
+      background: rgba(56, 189, 248, 0.16);
+      border-color: rgba(56, 189, 248, 0.4);
+      color: var(--accent-sky);
+    }
+
+    .sidebar-footer {
+      padding: 0.85rem 1rem;
+      border-top: 1px solid var(--border-subtle);
+      background: rgba(7, 11, 20, 0.6);
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+
+    .sb-footer-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* =========================================================================
+       ÁREA DE CONTENIDO PRINCIPAL + HEADER FIJO
+       ========================================================================= */
+    .app-main {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .top-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(15, 23, 42, 0.86);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-subtle);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+    }
+
+    .header-inner {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0.85rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .btn-toggle-sidebar {
+      width: 38px;
+      height: 38px;
+      border-radius: 9px;
+      background: rgba(30, 41, 59, 0.8);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .btn-toggle-sidebar:hover {
+      background: rgba(56, 189, 248, 0.16);
+      border-color: rgba(56, 189, 248, 0.4);
+      color: var(--accent-sky);
+    }
+
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.2), rgba(129, 140, 248, 0.25));
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-sky);
+      flex-shrink: 0;
+    }
+
+    .brand-text h1 {
+      font-size: 1.12rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .header-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      flex-wrap: wrap;
+    }
+
+    .ws-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.38rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      transition: all 0.25s ease;
+      background: rgba(51, 65, 85, 0.5);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .ws-badge.online {
+      background: rgba(16, 185, 129, 0.13);
+      color: #34d399;
+      border-color: rgba(16, 185, 129, 0.4);
+      box-shadow: 0 0 14px rgba(16, 185, 129, 0.15);
+    }
+
+    .ws-badge.offline {
+      background: rgba(239, 68, 68, 0.13);
+      color: #f87171;
+      border-color: rgba(239, 68, 68, 0.4);
+    }
+
+    .admin-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.38rem 0.85rem;
+      background: rgba(30, 41, 59, 0.75);
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    .btn-logout {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: rgba(239, 68, 68, 0.14);
+      color: #fca5a5;
+      border: 1px solid rgba(239, 68, 68, 0.38);
+      padding: 0.44rem 0.95rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.82rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .btn-logout:hover {
+      background: #dc2626;
+      color: #ffffff;
+      border-color: #dc2626;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(220, 38, 38, 0.35);
+    }
+
+    /* =========================================================================
+       CONTENEDOR DE MÉTRICAS ORGANIZABLES
+       ========================================================================= */
+    main {
+      width: 100%;
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 1.5rem 1.5rem 3.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .active-view-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      padding: 0.65rem 1rem;
+      border-radius: var(--radius-md);
+      background: rgba(15, 23, 42, 0.75);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+
+    .active-view-bar strong {
+      color: var(--accent-sky);
+    }
+
+    .metrics-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 1.75rem;
+    }
+
+    .metric-module {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      animation: fadeModule 0.24s ease-out;
+    }
+
+    .metric-module.is-hidden {
+      display: none !important;
+    }
+
+    @keyframes fadeModule {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .empty-layout-msg {
+      display: none;
+      text-align: center;
+      padding: 3rem 1.5rem;
+      border-radius: var(--radius-lg);
+      border: 1px dashed var(--border-strong);
+      background: rgba(15, 23, 42, 0.5);
+      color: var(--text-muted);
+    }
+
+    .section-title-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      padding-bottom: 0.65rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .section-heading {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+
+    .section-eyebrow {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      font-weight: 700;
+      color: var(--accent-sky);
+    }
+
+    .section-eyebrow.realtime {
+      color: #34d399;
+    }
+
+    .section-heading h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: -0.01em;
+    }
+
+    .source-tag {
+      font-size: 0.74rem;
+      padding: 0.28rem 0.7rem;
+      border-radius: 6px;
+      background: rgba(30, 41, 59, 0.8);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    /* =========================================================================
+       TARJETAS Y KPIs
+       ========================================================================= */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1.05rem;
+    }
+
+    body.kpi-two-cols .kpi-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .card {
+      background: linear-gradient(180deg, rgba(22, 32, 56, 0.72) 0%, rgba(15, 23, 42, 0.92) 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 1.2rem;
+      box-shadow: var(--shadow-card);
+      min-width: 0;
+      position: relative;
+      overflow: hidden;
+      transition: border-color 0.25s ease;
+    }
+
+    .card:hover {
+      border-color: var(--border-strong);
+    }
+
+    .kpi-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.65rem;
+    }
+
+    .kpi-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--kpi-accent, var(--accent-sky));
+      opacity: 0.85;
+    }
+
+    .kpi-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+    .kpi-label {
+      font-size: 0.81rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .kpi-chip {
+      font-size: 0.71rem;
+      font-weight: 700;
+      padding: 0.16rem 0.52rem;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent-sky);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .kpi-chip.emerald {
+      background: rgba(16, 185, 129, 0.14);
+      color: #34d399;
+      border-color: rgba(16, 185, 129, 0.32);
+    }
+
+    .kpi-chip.violet {
+      background: rgba(167, 139, 250, 0.14);
+      color: #c4b5fd;
+      border-color: rgba(167, 139, 250, 0.32);
+    }
+
+    .kpi-chip.amber {
+      background: rgba(245, 158, 11, 0.14);
+      color: #fcd34d;
+      border-color: rgba(245, 158, 11, 0.32);
+    }
+
+    .kpi-value-row {
+      display: flex;
+      align-items: baseline;
+      gap: 0.55rem;
+      flex-wrap: wrap;
+    }
+
+    .kpi-value {
+      font-size: 1.9rem;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--text-primary);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.1;
+    }
+
+    .kpi-value.moda-text {
+      font-size: 1.4rem;
+      text-transform: capitalize;
+    }
+
+    .kpi-subvalue {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--accent-sky);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 6px;
+      background: rgba(15, 23, 42, 0.9);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid rgba(148, 163, 184, 0.1);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      transition: width 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .kpi-formula {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      background: rgba(7, 11, 20, 0.55);
+      border: 1px solid rgba(148, 163, 184, 0.1);
+      padding: 0.36rem 0.58rem;
+      border-radius: var(--radius-sm);
+      font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+      line-height: 1.35;
+    }
+
+    .math-var {
+      font-family: 'Cambria Math', Georgia, 'Times New Roman', serif;
+      font-style: italic;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .math-bar {
+      display: inline-block;
+      border-top: 1.5px solid var(--text-secondary);
+      line-height: 0.95;
+      font-family: 'Cambria Math', Georgia, 'Times New Roman', serif;
+      font-style: italic;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    @keyframes kpiPulse {
+      0% { transform: scale(1); }
+      40% { transform: scale(1.035); filter: brightness(1.25); }
+      100% { transform: scale(1); }
+    }
+
+    .pulse-update {
+      animation: kpiPulse 0.42s ease-out;
+    }
+
+    /* =========================================================================
+       PANELES DE GRÁFICAS (CHART.JS)
+       ========================================================================= */
+    .charts-grid-hist {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.05rem;
+    }
+
+    .charts-grid-live {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 1.05rem;
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .card-header h3 {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .card-header p {
+      font-size: 0.77rem;
+      color: var(--text-muted);
+      margin-top: 0.15rem;
+    }
+
+    .chart-wrapper {
+      position: relative;
+      height: 255px;
+      width: 100%;
+    }
+
+    .chart-empty-overlay {
+      position: absolute;
+      inset: 0;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: rgba(15, 23, 42, 0.78);
+      border-radius: var(--radius-md);
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      padding: 1rem;
+    }
+
+    .stat-summary-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.65rem;
+      margin-top: 0.95rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .stat-pill {
+      background: rgba(7, 11, 20, 0.5);
+      border: 1px solid rgba(148, 163, 184, 0.1);
+      border-radius: 8px;
+      padding: 0.5rem 0.75rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.78rem;
+    }
+
+    .stat-pill-label {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      color: var(--text-secondary);
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .stat-pill strong {
+      font-variant-numeric: tabular-nums;
+      color: var(--text-primary);
+    }
+
+    /* =========================================================================
+       TOAST / BANNER DE NOTIFICACIÓN EN VIVO
+       ========================================================================= */
+    .toast-banner {
+      display: none;
+      position: sticky;
+      top: 4.5rem;
+      z-index: 85;
+      padding: 0.85rem 1.15rem;
+      border-radius: var(--radius-md);
+      background: rgba(15, 23, 42, 0.95);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--border-strong);
+      border-left-width: 4px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5);
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      animation: toastSlideIn 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes toastSlideIn {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .toast-banner.creada {
+      border-color: rgba(34, 197, 94, 0.4);
+      border-left-color: #22c55e;
+      background: linear-gradient(90deg, rgba(22, 101, 52, 0.38), rgba(15, 23, 42, 0.96) 45%);
+      color: #bbf7d0;
+    }
+
+    .toast-banner.actualizada {
+      border-color: rgba(234, 179, 8, 0.4);
+      border-left-color: #eab308;
+      background: linear-gradient(90deg, rgba(133, 77, 14, 0.38), rgba(15, 23, 42, 0.96) 45%);
+      color: #fef08a;
+    }
+
+    .toast-banner.eliminada {
+      border-color: rgba(239, 68, 68, 0.4);
+      border-left-color: #ef4444;
+      background: linear-gradient(90deg, rgba(127, 29, 29, 0.42), rgba(15, 23, 42, 0.96) 45%);
+      color: #fecaca;
+    }
+
+    .toast-content {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+
+    .toast-time {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-family: monospace;
+      white-space: nowrap;
+    }
+
+    /* =========================================================================
+       MAPA DE CALOR (HEATMAP) EN TIEMPO REAL
+       ========================================================================= */
+    .heatmap-legend {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      flex-wrap: wrap;
+    }
+
+    .legend-scale {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .legend-box {
+      width: 18px;
+      height: 12px;
+      border-radius: 3px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .heatmap-scroll {
+      overflow-x: auto;
+      padding-bottom: 0.25rem;
+    }
+
+    .heatmap-table {
+      width: 100%;
+      min-width: 660px;
+      border-collapse: separate;
+      border-spacing: 6px;
+    }
+
+    .heatmap-table th {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-align: center;
+      padding: 0.35rem 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .heatmap-table th.row-header {
+      text-align: left;
+      min-width: 150px;
+    }
+
+    .heatmap-row-label {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.81rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      padding: 0.4rem 0.5rem;
+      text-transform: capitalize;
+      white-space: nowrap;
+    }
+
+    .hm-cell {
+      border-radius: 8px;
+      padding: 0.52rem 0.4rem;
+      text-align: center;
+      font-variant-numeric: tabular-nums;
+      transition: transform 0.2s ease, background-color 0.35s ease, box-shadow 0.35s ease;
+      border: 1px solid rgba(148, 163, 184, 0.1);
+      position: relative;
+      cursor: default;
+    }
+
+    .hm-cell:hover {
+      transform: scale(1.05);
+      z-index: 2;
+      border-color: rgba(255, 255, 255, 0.45);
+    }
+
+    .hm-val {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 700;
+      line-height: 1.15;
+    }
+
+    .hm-pct {
+      display: block;
+      font-size: 0.66rem;
+      opacity: 0.82;
+      margin-top: 2px;
+    }
+
+    .hm-lvl-0 {
+      background: rgba(15, 23, 42, 0.55);
+      color: #475569;
+    }
+    .hm-lvl-1 {
+      background: rgba(14, 165, 233, 0.18);
+      border-color: rgba(56, 189, 248, 0.25);
+      color: #bae6fd;
+    }
+    .hm-lvl-2 {
+      background: rgba(6, 182, 212, 0.38);
+      border-color: rgba(34, 211, 238, 0.4);
+      color: #ecfeff;
+    }
+    .hm-lvl-3 {
+      background: rgba(99, 102, 241, 0.58);
+      border-color: rgba(129, 140, 248, 0.55);
+      color: #ffffff;
+    }
+    .hm-lvl-4 {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.85), rgba(56, 189, 248, 0.85));
+      border-color: rgba(110, 231, 183, 0.75);
+      color: #ffffff;
+      box-shadow: 0 0 16px rgba(16, 185, 129, 0.28);
+    }
+
+    .hm-total-cell {
+      background: rgba(30, 41, 59, 0.75);
+      color: var(--accent-sky);
+      font-weight: 700;
+      font-size: 0.82rem;
+      border-radius: 8px;
+      padding: 0.5rem;
+      text-align: center;
+      font-variant-numeric: tabular-nums;
+      border: 1px solid rgba(56, 189, 248, 0.18);
+    }
+
+    @keyframes hmFlash {
+      0% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.85); transform: scale(1.06); }
+      100% { box-shadow: 0 0 0 10px rgba(52, 211, 153, 0); transform: scale(1); }
+    }
+
+    .hm-active-flash {
+      animation: hmFlash 0.85s ease-out;
+    }
+
+    /* =========================================================================
+       TABLA DE INTERACCIONES EN TIEMPO REAL
+       ========================================================================= */
+    .table-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.34rem 0.8rem;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+
+    .table-meta strong {
+      color: var(--accent-sky);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .table-scroll {
+      max-height: 460px;
+      overflow: auto;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+      background: rgba(7, 11, 20, 0.45);
+    }
+
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.85rem;
+    }
+
+    table.data-table thead th {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      background: #0b1324;
+      color: var(--text-muted);
+      font-weight: 700;
+      font-size: 0.73rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid var(--border-strong);
+      white-space: nowrap;
+    }
+
+    table.data-table tbody td {
+      padding: 0.78rem 1rem;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.09);
+      color: var(--text-secondary);
+      vertical-align: middle;
+    }
+
+    table.data-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    table.data-table tbody tr:hover {
+      background: rgba(30, 41, 59, 0.48);
+    }
+
+    @keyframes rowNewFlash {
+      0% { background-color: rgba(34, 197, 94, 0.28); }
+      100% { background-color: transparent; }
+    }
+
+    @keyframes rowEditFlash {
+      0% { background-color: rgba(234, 179, 8, 0.28); }
+      100% { background-color: transparent; }
+    }
+
+    tr.flash-creada {
+      animation: rowNewFlash 1.8s ease-out;
+    }
+
+    tr.flash-actualizada {
+      animation: rowEditFlash 1.8s ease-out;
+    }
+
+    .id-code {
+      font-family: 'JetBrains Mono', Consolas, monospace;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      background: rgba(30, 41, 59, 0.65);
+      padding: 0.18rem 0.45rem;
+      border-radius: 5px;
+      white-space: nowrap;
+    }
+
+    .user-code {
+      font-weight: 700;
+      color: var(--text-primary);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .badge-tipo {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.22rem 0.62rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: capitalize;
+      white-space: nowrap;
+      border: 1px solid transparent;
+    }
+
+    .comment-cell {
+      max-width: 340px;
+      line-height: 1.4;
+      color: var(--text-primary);
+    }
+
+    .comment-muted {
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    .date-cell {
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+      font-size: 0.79rem;
+      color: var(--text-muted);
+    }
+
+    .edited-tag {
+      display: inline-block;
+      margin-left: 0.35rem;
+      font-size: 0.67rem;
+      padding: 0.08rem 0.38rem;
+      border-radius: 4px;
+      background: rgba(245, 158, 11, 0.16);
+      color: #fcd34d;
+      border: 1px solid rgba(245, 158, 11, 0.3);
+    }
+
+    .empty-msg {
+      text-align: center;
+      color: var(--text-muted);
+      padding: 2.5rem 1rem !important;
+      font-size: 0.88rem;
+    }
+
+    /* =========================================================================
+       RESPONSIVIDAD (DESKTOP, TABLET Y MÓVIL)
+       ========================================================================= */
+    @media (max-width: 1240px) {
+      .kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .charts-grid-live {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 1024px) {
+      .sidebar {
+        position: fixed;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        margin-left: 0 !important;
+        transform: translateX(-100%);
+        box-shadow: 16px 0 40px rgba(0, 0, 0, 0.65);
+      }
+
+      body.sidebar-mobile-open .sidebar {
+        transform: translateX(0);
+      }
+
+      body.sidebar-mobile-open .sidebar-backdrop {
+        display: block;
+      }
+
+      .btn-close-sidebar {
+        display: inline-flex;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .charts-grid-hist {
+        grid-template-columns: 1fr;
+      }
+      .header-inner {
+        padding: 0.8rem 1rem;
+      }
+      main {
+        padding: 1.15rem 1rem 2.5rem;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .kpi-grid,
+      body.kpi-two-cols .kpi-grid {
+        grid-template-columns: 1fr;
+      }
+      .stat-summary-row {
+        grid-template-columns: 1fr;
+      }
+      .header-controls {
+        width: 100%;
+        justify-content: space-between;
+      }
+      .kpi-value {
+        font-size: 1.65rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="app-shell">
+    <!-- Backdrop oscuro para modo drawer en tablet/móvil -->
+    <div id="sidebarBackdrop" class="sidebar-backdrop"></div>
+
+    <!-- =======================================================================
+         BARRA LATERAL PARA ORGANIZAR LAS MÉTRICAS
+         ======================================================================= -->
+    <aside id="sidebar" class="sidebar" aria-label="Organizador de métricas">
+      <div class="sidebar-header">
+        <div class="sidebar-title">
+          <div class="sidebar-badge-icon" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+              <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+              <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+              <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+            </svg>
+          </div>
+          <div>
+            <strong>Organizador de Métricas</strong>
+            <span>Vistas, orden y visibilidad</span>
+          </div>
+        </div>
+        <button id="btnCloseSidebar" class="btn-close-sidebar" type="button" aria-label="Cerrar barra lateral">✕</button>
+      </div>
+
+      <div class="sidebar-body">
+        <!-- Grupo 1: Vistas preconfiguradas por enfoque analítico -->
+        <div class="sb-group">
+          <div class="sb-group-header">
+            <span class="sb-group-label">Vistas de Trabajo</span>
+          </div>
+
+          <button type="button" class="sb-view-btn active" data-preset="all">
+            <span class="sb-view-left"><span>🌐</span><span>Vista General 360°</span></span>
+            <span id="badgePresetAll" class="sb-count-pill">6</span>
+          </button>
+
+          <button type="button" class="sb-view-btn" data-preset="historical">
+            <span class="sb-view-left"><span>🗄️</span><span>Analítica Histórica (SQL)</span></span>
+            <span id="badgePresetHist" class="sb-count-pill">--</span>
+          </button>
+
+          <button type="button" class="sb-view-btn" data-preset="realtime">
+            <span class="sb-view-left"><span>⚡</span><span>Tiempo Real (NoSQL)</span></span>
+            <span id="badgePresetLive" class="sb-count-pill">0</span>
+          </button>
+
+          <button type="button" class="sb-view-btn" data-preset="charts">
+            <span class="sb-view-left"><span>📊</span><span> Gráficas y Mapa de Calor</span></span>
+            <span class="sb-count-pill">Visual</span>
+          </button>
+
+          <button type="button" class="sb-view-btn" data-preset="monitoring">
+            <span class="sb-view-left"><span>📋</span><span>Monitoreo y Bitácora</span></span>
+            <span class="sb-count-pill">Tabla</span>
+          </button>
+        </div>
+
+        <!-- Grupo 2: Organizar orden (↑↓) y visibilidad individual de paneles -->
+        <div class="sb-group">
+          <div class="sb-group-header">
+            <span class="sb-group-label">Orden y Paneles Activos</span>
+            <button id="btnResetLayout" type="button" class="sb-link-action">Restablecer</button>
+          </div>
+          <div id="organizerList" class="sb-organizer-list">
+            <!-- Renderizado dinámicamente según orden y visibilidad actual -->
+          </div>
+        </div>
+
+        <!-- Grupo 3: Distribución visual de tarjetas KPI -->
+        <div class="sb-group">
+          <div class="sb-group-header">
+            <span class="sb-group-label">Distribución de KPIs</span>
+          </div>
+          <div class="sb-density-grid">
+            <button id="btnKpi4Col" type="button" class="sb-density-btn active">4 Columnas</button>
+            <button id="btnKpi2Col" type="button" class="sb-density-btn">2 Columnas</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="sb-footer-row">
+          <span>Fuente SQL (TiDB):</span>
+          <strong id="sbStatusSql" style="color: var(--accent-sky);">Conectando...</strong>
+        </div>
+        <div class="sb-footer-row">
+          <span>Stream Firestore:</span>
+          <strong id="sbStatusWs" style="color: #f87171;">Desconectado</strong>
+        </div>
+      </div>
+    </aside>
+
+    <!-- =======================================================================
+         CONTENIDO PRINCIPAL
+         ======================================================================= -->
+    <div class="app-main">
+      <!-- 1. HEADER FIJO Y LIMPIO -->
+      <header class="top-header">
+        <div class="header-inner">
+          <div class="brand">
+            <button id="btnToggleSidebar" class="btn-toggle-sidebar" type="button" title="Mostrar u ocultar barra lateral de métricas" aria-label="Alternar barra lateral">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="12" x2="15" y2="12"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+              </svg>
+            </button>
+
+            <div class="brand-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3v18h18"></path>
+                <path d="m19 9-5 5-4-4-3 3"></path>
+              </svg>
+            </div>
+
+            <div class="brand-text">
+              <h1>Community 360 · Dashboard Analítico</h1>
+              <span>Arquitectura Híbrida TiDB Cloud (SQL) + Firebase Firestore (NoSQL)</span>
+            </div>
+          </div>
+
+          <div class="header-controls">
+            <span id="wsStatus" class="ws-badge offline">🔴 Desconectado</span>
+            <span id="adminName" class="admin-pill">👤 Verificando sesión...</span>
+            <button id="btnLogout" class="btn-logout" type="button">Cerrar Sesión</button>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <!-- Barra informativa de organización actual -->
+        <div class="active-view-bar">
+          <div>
+            Vista activa: <strong id="activeViewLabel">Vista General 360°</strong>
+            <span id="activeModulesSummary" style="color: var(--text-muted); margin-left: 0.45rem;">· 6 de 6 módulos visibles</span>
+          </div>
+          <button id="btnShowAllInline" type="button" class="sb-link-action" style="display: none;">Mostrar los 6 módulos</button>
+        </div>
+
+        <!-- Banner Toast Animado (siempre visible en eventos WebSocket) -->
+        <div id="toastNotificacion" class="toast-banner" role="status" aria-live="polite">
+          <div id="toastTexto" class="toast-content"></div>
+          <span id="toastHora" class="toast-time"></span>
+        </div>
+
+        <!-- Mensaje si el usuario oculta manualmente los 6 paneles -->
+        <div id="emptyLayoutMsg" class="empty-layout-msg">
+          <p style="margin-bottom: 0.65rem;">Has ocultado todos los módulos de métricas desde la barra lateral.</p>
+          <button id="btnRestoreFromEmpty" type="button" class="sb-link-action" style="font-size: 0.86rem;">Activar todos los módulos</button>
+        </div>
+
+        <!-- Pila flexible de módulos organizables (reordenables vía CSS order sin recrear el DOM) -->
+        <div id="metricsContainer" class="metrics-stack">
+
+          <!-- MÓDULO 1: KPIs HISTÓRICOS (TiDB CLOUD) -->
+          <section id="mod-hist-kpis" class="metric-module" aria-label="Sección 1 Analítica Histórica">
+            <div class="section-title-bar">
+              <div class="section-heading">
+                <span class="section-eyebrow">Sección 1 · Analítica Histórica · KPIs</span>
+              </div>
+              <span class="source-tag">API REST · GET /api/dashboard/resumen · JWT</span>
+            </div>
+
+            <div class="kpi-grid">
+              <article class="card kpi-card" style="--kpi-accent: #38bdf8;">
+                <div class="kpi-top">
+                  <span class="kpi-label">Total de Usuarios</span>
+                  <span class="kpi-chip">Padrón SQL</span>
+                </div>
+                <div class="kpi-value-row">
+                  <strong id="kpiUsuarios" class="kpi-value">--</strong>
+                </div>
+              </article>
+
+              <article class="card kpi-card" style="--kpi-accent: #818cf8;">
+                <div class="kpi-top">
+                  <span class="kpi-label">Ubicaciones con Consentimiento</span>
+                  <span id="chipUbicaciones" class="kpi-chip">--%</span>
+                </div>
+                <div class="kpi-value-row">
+                  <strong id="kpiUbicaciones" class="kpi-value">--</strong>
+                </div>
+              </article>
+
+              <article class="card kpi-card" style="--kpi-accent: #10b981;">
+                <div class="kpi-top">
+                  <span class="kpi-label">Usuarios Activos</span>
+                  <span id="tasaActividadBadge" class="kpi-chip emerald">Tasa: --%</span>
+                </div>
+                <div class="kpi-value-row">
+                  <strong id="kpiActivos" class="kpi-value">--</strong>
+                  <span id="tasaActividadSub" class="kpi-subvalue" style="color: #34d399;">--%</span>
+                </div>
+                <div class="progress-track" aria-hidden="true">
+                  <div id="barActividad" class="progress-fill" style="background: linear-gradient(90deg, #10b981, #34d399);"></div>
+                </div>
+              </article>
+
+              <article class="card kpi-card" style="--kpi-accent: #a78bfa;">
+                <div class="kpi-top">
+                  <span class="kpi-label">Usuarios Anonimizados</span>
+                  <span id="tasaAnonimizacionBadge" class="kpi-chip violet">Tasa: --%</span>
+                </div>
+                <div class="kpi-value-row">
+                  <strong id="kpiAnonimizados" class="kpi-value">--</strong>
+                  <span id="tasaAnonimizacionSub" class="kpi-subvalue" style="color: #c4b5fd;">--%</span>
+                </div>
+                <div class="progress-track" aria-hidden="true">
+                  <div id="barAnonimizacion" class="progress-fill" style="background: linear-gradient(90deg, #8b5cf6, #c084fc);"></div>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- MÓDULO 2: GRÁFICAS DE DONA HISTÓRICAS (TiDB CLOUD) -->
+          <section id="mod-hist-charts" class="metric-module" aria-label="Gráficas Históricas TiDB Cloud">
+            <div class="charts-grid-hist">
+              <div class="card">
+                <div class="card-header">
+                  <div>
+                    <h3>Distribución de Actividad de Usuarios</h3>
+                    <p>Activos vs. Inactivos / No activos (<code>total_usuarios - usuarios_activos</code>)</p>
+                  </div>
+                  <span class="source-tag">TiDB Cloud</span>
+                </div>
+                <div class="chart-wrapper">
+                  <canvas id="chartHistActividad"></canvas>
+                  <div id="emptyHistActividad" class="chart-empty-overlay">Sin registros de usuarios en TiDB Cloud</div>
+                </div>
+                <div class="stat-summary-row">
+                  <div class="stat-pill">
+                    <span class="stat-pill-label"><span class="dot" style="background:#10b981;"></span>Activos</span>
+                    <strong id="leyendaHistActivos">--</strong>
+                  </div>
+                  <div class="stat-pill">
+                    <span class="stat-pill-label"><span class="dot" style="background:#334155;"></span>Inactivos / Otros</span>
+                    <strong id="leyendaHistInactivos">--</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card">
+                <div class="card-header">
+                  <div>
+                    <h3>Privacidad y Consentimiento de Datos</h3>
+                    <p>Con Consentimiento vs. Anonimizados (<code>consentimiento_datos = 'no'</code>)</p>
+                  </div>
+                  <span class="source-tag">TiDB Cloud</span>
+                </div>
+                <div class="chart-wrapper">
+                  <canvas id="chartHistPrivacidad"></canvas>
+                  <div id="emptyHistPrivacidad" class="chart-empty-overlay">Sin registros de privacidad en TiDB Cloud</div>
+                </div>
+                <div class="stat-summary-row">
+                  <div class="stat-pill">
+                    <span class="stat-pill-label"><span class="dot" style="background:#38bdf8;"></span>Con Consentimiento</span>
+                    <strong id="leyendaHistConsentimiento">--</strong>
+                  </div>
+                  <div class="stat-pill">
+                    <span class="stat-pill-label"><span class="dot" style="background:#a78bfa;"></span>Anonimizados</span>
+                    <strong id="leyendaHistAnonimizados">--</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- MÓDULO 3: 4 INDICADORES DINÁMICOS EN VIVO -->
+          <section id="mod-live-kpis" class="metric-module" aria-label="Sección 2 Analítica en Tiempo Real">
+            <div class="section-title-bar">
+              <div class="section-heading">
+                <span class="section-eyebrow realtime">Sección 2 · Analítica en Tiempo Real · KPIs</span>
+              </div>
+              <span class="source-tag">Eventos CRUD en vivo desde Postman · Sin recarga</span>
+            </div>
+
+            <div class="kpi-grid">
+              <article class="card kpi-card" style="--kpi-accent: #38bdf8;">
+                <div class="kpi-top">
+                  <span class="kpi-label">Total de Interacciones (<span class="math-var">N</span>)</span>
+                  <span class="kpi-chip">En vivo</span>
+                </div>
+                <div class="kpi-value-row">
+                  <strong id="liveKpiTotal" class="kpi-value">0</strong>
+                </div>
+              </article>
+
+              <article class="card kpi-card" style="--kpi-accent: #10b981;">
+                <div class="kpi-top">
+                  <span class="kpi-label">Usuarios Únicos Activos (<span class="math-var">U</span>)</span>
+                  <span class="kpi-chip emerald">Distintos</span>
+                </div>
+                <div class="kpi-value-row">
+                  <strong id="liveKpiUnicos" class="kpi-value">0</strong>
+                </div>
+              </article>
+
+              <article class="card kpi-card" style="--kpi-accent: #f59e0b;">
+                <div class="kpi-top">
+                  <span class="kpi-label">Promedio por Usuario (<span class="math-bar">x</span>)</span>
+                  <span class="kpi-chip amber">Media</span>
+                </div>
+                <div class="kpi-value-row">
+                  <strong id="liveKpiPromedio" class="kpi-value">0.00</strong>
+                </div>
+              </article>
+
+              <article class="card kpi-card" style="--kpi-accent: #a78bfa;">
+                <div class="kpi-top">
+                  <span class="kpi-label">Tipo Predominante (Moda)</span>
+                  <span id="liveKpiModaPct" class="kpi-chip violet">0.0%</span>
+                </div>
+                <div class="kpi-value-row">
+                  <strong id="liveKpiModa" class="kpi-value moda-text">Sin datos</strong>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- MÓDULO 4: GRÁFICAS EN VIVO (BARRAS + DONA) -->
+          <section id="mod-live-charts" class="metric-module" aria-label="Gráficas de Interacciones en Tiempo Real">
+            <div class="charts-grid-live">
+              <div class="card">
+                <div class="card-header">
+                  <div>
+                    <h3>Volumen de Interacciones por Tipo</h3>
+                    <p>Conteo absoluto agrupado por <code>tipo</code> (actualización instantánea vía <code>.update()</code>)</p>
+                  </div>
+                  <span class="source-tag">Barras · Tiempo Real</span>
+                </div>
+                <div class="chart-wrapper">
+                  <canvas id="chartVivoBarras"></canvas>
+                  <div id="emptyVivoBarras" class="chart-empty-overlay">No hay interacciones para graficar. Envía un POST desde Postman.</div>
+                </div>
+              </div>
+
+              <div class="card">
+                <div class="card-header">
+                  <div>
+                    <h3>Participación Porcentual por Tipo</h3>
+                    <p>Proporción relativa sobre el total <span class="math-var">N</span> sincronizada en vivo</p>
+                  </div>
+                  <span class="source-tag">Dona · Tiempo Real</span>
+                </div>
+                <div class="chart-wrapper">
+                  <canvas id="chartVivoDona"></canvas>
+                  <div id="emptyVivoDona" class="chart-empty-overlay">Esperando registros en tiempo real...</div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- MÓDULO 5: MAPA DE CALOR (HEATMAP) EN VIVO -->
+          <section id="mod-live-heatmap" class="metric-module" aria-label="Mapa de Calor en Tiempo Real">
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <h3>Mapa de Calor de Actividad en Vivo (Tipo × Franja Horaria)</h3>
+                  <p>Matriz de densidad que cruza cada <code>tipo</code> de interacción contra el bloque horario del registro, recalculando su intensidad ante eventos <code>POST</code>, <code>PUT</code> o <code>DELETE</code></p>
+                </div>
+                <div class="heatmap-legend" aria-label="Leyenda de intensidad del mapa de calor">
+                  <span>Menor intensidad</span>
+                  <div class="legend-scale">
+                    <span class="legend-box hm-lvl-0" title="0 interacciones (Sin actividad)"></span>
+                    <span class="legend-box hm-lvl-1" title="1% - 25% del pico (Baja)"></span>
+                    <span class="legend-box hm-lvl-2" title="26% - 50% del pico (Moderada)"></span>
+                    <span class="legend-box hm-lvl-3" title="51% - 75% del pico (Alta)"></span>
+                    <span class="legend-box hm-lvl-4" title="76% - 100% del pico (Intensidad máxima)"></span>
+                  </div>
+                  <span>Mayor intensidad</span>
+                </div>
+              </div>
+
+              <div id="heatmapContainer" class="heatmap-scroll">
+                <!-- Renderizado dinámicamente con datos reales -->
+              </div>
+            </div>
+          </section>
+
+          <!-- MÓDULO 6: TABLA DE INTERACCIONES EN TIEMPO REAL -->
+          <section id="mod-live-table" class="metric-module" aria-label="Tabla de Interacciones en Tiempo Real">
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <h3>Bitácora de Interacciones en Tiempo Real</h3>
+                  <p>Sincronizada directamente con Firebase Cloud Firestore y eventos Socket.io</p>
+                </div>
+                <span class="table-meta">Registros visibles: <strong id="totalInteracciones">0</strong></span>
+              </div>
+
+              <div class="table-scroll">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>ID</th>
+                      <th>ID Usuario</th>
+                      <th>Tipo</th>
+                      <th>Comentario</th>
+                      <th>Fecha</th>
+                      <th>Registrado por</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tablaInteracciones">
+                    <tr>
+                      <td colspan="6" class="empty-msg">Cargando interacciones desde Firestore...</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Cliente oficial de Socket.io servido por el backend -->
+  <script src="/socket.io/socket.io.js"></script>
+  <script>
+    // =========================================================================
+    // AUTENTICACIÓN Y PROTECCIÓN DE RUTA JWT
+    // =========================================================================
+    const token = localStorage.getItem('token_c360');
+
+    if (!token) {
+      window.location.replace('/index.html');
+    }
+
+    try {
+      const adminGuardado = JSON.parse(localStorage.getItem('admin_c360') || 'null');
+      if (adminGuardado && adminGuardado.nombre_completo) {
+        document.getElementById('adminName').textContent = `👤 ${adminGuardado.nombre_completo}`;
+      }
+    } catch (_) { /* ignorar JSON inválido */ }
+
+    // =========================================================================
+    // SISTEMA DE BARRA LATERAL Y ORGANIZACIÓN DE MÉTRICAS
+    // =========================================================================
+    const STORAGE_LAYOUT_KEY = 'layout_metricas_c360';
+
+    const CATALOGO_MODULOS = [
+      { id: 'mod-hist-kpis',   titulo: 'KPIs Históricos',       fuente: 'SQL · TiDB Cloud' },
+      { id: 'mod-hist-charts', titulo: 'Donas Históricas',      fuente: 'SQL · Actividad y Privacidad' },
+      { id: 'mod-live-kpis',   titulo: 'KPIs en Tiempo Real',   fuente: 'Vivo · N, U, x̄, Moda' },
+      { id: 'mod-live-charts', titulo: 'Barras y Dona en Vivo', fuente: 'Vivo · Volumen y %' },
+      { id: 'mod-live-heatmap',titulo: 'Mapa de Calor',         fuente: 'Vivo · Tipo × Horario' },
+      { id: 'mod-live-table',  titulo: 'Bitácora en Vivo',      fuente: 'Vivo · Tabla Firestore' }
+    ];
+
+    const VISTAS_PRESET = {
+      all: {
+        nombre: 'Vista General 360°',
+        activos: ['mod-hist-kpis', 'mod-hist-charts', 'mod-live-kpis', 'mod-live-charts', 'mod-live-heatmap', 'mod-live-table']
+      },
+      historical: {
+        nombre: 'Analítica Histórica (TiDB SQL)',
+        activos: ['mod-hist-kpis', 'mod-hist-charts']
+      },
+      realtime: {
+        nombre: 'Analítica en Tiempo Real (NoSQL)',
+        activos: ['mod-live-kpis', 'mod-live-charts', 'mod-live-heatmap', 'mod-live-table']
+      },
+      charts: {
+        nombre: 'Gráficas y Mapa de Calor',
+        activos: ['mod-hist-charts', 'mod-live-charts', 'mod-live-heatmap']
+      },
+      monitoring: {
+        nombre: 'Monitoreo y Bitácora Operativa',
+        activos: ['mod-live-kpis', 'mod-live-table']
+      }
+    };
+
+    function crearEstadoLayoutPorDefecto() {
+      return {
+        preset: 'all',
+        kpiDosColumnas: false,
+        orden: CATALOGO_MODULOS.map(m => m.id),
+        visibles: {
+          'mod-hist-kpis': true,
+          'mod-hist-charts': true,
+          'mod-live-kpis': true,
+          'mod-live-charts': true,
+          'mod-live-heatmap': true,
+          'mod-live-table': true
+        }
+      };
+    }
+
+    function cargarEstadoLayout() {
+      const base = crearEstadoLayoutPorDefecto();
+      try {
+        const guardado = JSON.parse(localStorage.getItem(STORAGE_LAYOUT_KEY) || 'null');
+        if (!guardado || typeof guardado !== 'object') return base;
+
+        const idsValidos = new Set(CATALOGO_MODULOS.map(m => m.id));
+        if (Array.isArray(guardado.orden)) {
+          const filtrados = guardado.orden.filter(id => idsValidos.has(id));
+          for (const id of idsValidos) {
+            if (!filtrados.includes(id)) filtrados.push(id);
+          }
+          base.orden = filtrados;
+        }
+        if (guardado.visibles && typeof guardado.visibles === 'object') {
+          for (const id of idsValidos) {
+            if (typeof guardado.visibles[id] === 'boolean') {
+              base.visibles[id] = guardado.visibles[id];
+            }
+          }
+        }
+        if (typeof guardado.preset === 'string') base.preset = guardado.preset;
+        if (typeof guardado.kpiDosColumnas === 'boolean') base.kpiDosColumnas = guardado.kpiDosColumnas;
+      } catch (_) { /* usar estado por defecto */ }
+      return base;
+    }
+
+    let estadoLayout = cargarEstadoLayout();
+
+    function guardarEstadoLayout() {
+      try {
+        localStorage.setItem(STORAGE_LAYOUT_KEY, JSON.stringify(estadoLayout));
+      } catch (_) { /* ignorar cuota llena */ }
+    }
+
+    // Instancias Chart.js declaradas antes para redimensionar tras cambios de vista
+    let chartHistActividad = null;
+    let chartHistPrivacidad = null;
+    let chartVivoBarras = null;
+    let chartVivoDona = null;
+
+    function redimensionarGraficasActivas() {
+      requestAnimationFrame(() => {
+        if (chartHistActividad) chartHistActividad.resize();
+        if (chartHistPrivacidad) chartHistPrivacidad.resize();
+        if (chartVivoBarras) chartVivoBarras.resize();
+        if (chartVivoDona) chartVivoDona.resize();
+      });
+    }
+
+    function aplicarEstadoLayout() {
+      let totalVisibles = 0;
+
+      estadoLayout.orden.forEach((idModulo, idx) => {
+        const seccion = document.getElementById(idModulo);
+        if (!seccion) return;
+        seccion.style.order = String(idx);
+        const esVisible = Boolean(estadoLayout.visibles[idModulo]);
+        seccion.classList.toggle('is-hidden', !esVisible);
+        if (esVisible) totalVisibles++;
+      });
+
+      // Densidad de columnas KPI
+      document.body.classList.toggle('kpi-two-cols', estadoLayout.kpiDosColumnas);
+      document.getElementById('btnKpi4Col').classList.toggle('active', !estadoLayout.kpiDosColumnas);
+      document.getElementById('btnKpi2Col').classList.toggle('active', estadoLayout.kpiDosColumnas);
+
+      // Resaltar preset activo en la barra lateral
+      document.querySelectorAll('.sb-view-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.preset === estadoLayout.preset);
+      });
+
+      // Actualizar encabezado de estado de vista
+      const nombreVista = VISTAS_PRESET[estadoLayout.preset]
+        ? VISTAS_PRESET[estadoLayout.preset].nombre
+        : 'Vista Personalizada';
+      document.getElementById('activeViewLabel').textContent = nombreVista;
+      document.getElementById('activeModulesSummary').textContent =
+        `· ${totalVisibles} de ${CATALOGO_MODULOS.length} módulos visibles`;
+      document.getElementById('badgePresetAll').textContent = String(totalVisibles);
+
+      const faltanModulos = totalVisibles < CATALOGO_MODULOS.length;
+      document.getElementById('btnShowAllInline').style.display = faltanModulos ? 'inline-block' : 'none';
+      document.getElementById('emptyLayoutMsg').style.display = totalVisibles === 0 ? 'block' : 'none';
+
+      renderizarListaOrganizadora();
+      guardarEstadoLayout();
+      redimensionarGraficasActivas();
+    }
+
+    function renderizarListaOrganizadora() {
+      const contenedor = document.getElementById('organizerList');
+      const mapaMeta = new Map(CATALOGO_MODULOS.map(m => [m.id, m]));
+
+      contenedor.innerHTML = estadoLayout.orden.map((idModulo, idx) => {
+        const meta = mapaMeta.get(idModulo);
+        const activo = Boolean(estadoLayout.visibles[idModulo]);
+        const esPrimero = idx === 0;
+        const esUltimo = idx === estadoLayout.orden.length - 1;
+
+        return `
+          <div class="sb-module-item ${activo ? '' : 'muted'}">
+            <div class="sb-module-info">
+              <span class="sb-order-num">${idx + 1}</span>
+              <div class="sb-module-text">
+                <span class="sb-module-title">${meta.titulo}</span>
+                <span class="sb-module-tag">${meta.fuente}</span>
+              </div>
+            </div>
+            <div class="sb-module-actions">
+              <button type="button" class="sb-move-btn" data-move="up" data-id="${idModulo}" title="Subir módulo" ${esPrimero ? 'disabled' : ''}>↑</button>
+              <button type="button" class="sb-move-btn" data-move="down" data-id="${idModulo}" title="Bajar módulo" ${esUltimo ? 'disabled' : ''}>↓</button>
+              <button type="button" class="sb-switch" role="switch" aria-checked="${activo}" data-toggle="${idModulo}" title="Mostrar u ocultar módulo"></button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function seleccionarPreset(clavePreset) {
+      const config = VISTAS_PRESET[clavePreset];
+      if (!config) return;
+      estadoLayout.preset = clavePreset;
+      const setActivos = new Set(config.activos);
+      for (const m of CATALOGO_MODULOS) {
+        estadoLayout.visibles[m.id] = setActivos.has(m.id);
+      }
+      aplicarEstadoLayout();
+
+      if (window.innerWidth <= 1024) {
+        document.body.classList.remove('sidebar-mobile-open');
+      }
+    }
+
+    // Eventos de la Barra Lateral
+    document.querySelectorAll('.sb-view-btn').forEach(btn => {
+      btn.addEventListener('click', () => seleccionarPreset(btn.dataset.preset));
+    });
+
+    document.getElementById('organizerList').addEventListener('click', (e) => {
+      const btnMove = e.target.closest('[data-move]');
+      if (btnMove && !btnMove.disabled) {
+        const id = btnMove.dataset.id;
+        const dir = btnMove.dataset.move;
+        const idx = estadoLayout.orden.indexOf(id);
+        const nuevoIdx = dir === 'up' ? idx - 1 : idx + 1;
+        if (idx !== -1 && nuevoIdx >= 0 && nuevoIdx < estadoLayout.orden.length) {
+          const copia = [...estadoLayout.orden];
+          [copia[idx], copia[nuevoIdx]] = [copia[nuevoIdx], copia[idx]];
+          estadoLayout.orden = copia;
+          aplicarEstadoLayout();
+        }
+        return;
+      }
+
+      const btnToggle = e.target.closest('[data-toggle]');
+      if (btnToggle) {
+        const id = btnToggle.dataset.toggle;
+        estadoLayout.visibles[id] = !estadoLayout.visibles[id];
+        estadoLayout.preset = 'custom';
+        aplicarEstadoLayout();
+      }
+    });
+
+    document.getElementById('btnResetLayout').addEventListener('click', () => {
+      estadoLayout = crearEstadoLayoutPorDefecto();
+      aplicarEstadoLayout();
+    });
+
+    document.getElementById('btnShowAllInline').addEventListener('click', () => seleccionarPreset('all'));
+    document.getElementById('btnRestoreFromEmpty').addEventListener('click', () => seleccionarPreset('all'));
+
+    document.getElementById('btnKpi4Col').addEventListener('click', () => {
+      estadoLayout.kpiDosColumnas = false;
+      aplicarEstadoLayout();
+    });
+
+    document.getElementById('btnKpi2Col').addEventListener('click', () => {
+      estadoLayout.kpiDosColumnas = true;
+      aplicarEstadoLayout();
+    });
+
+    // Botón para alternar la barra lateral en Desktop y Móvil
+    document.getElementById('btnToggleSidebar').addEventListener('click', () => {
+      if (window.innerWidth <= 1024) {
+        document.body.classList.toggle('sidebar-mobile-open');
+      } else {
+        document.body.classList.toggle('sidebar-collapsed');
+        setTimeout(redimensionarGraficasActivas, 300);
+      }
+    });
+
+    document.getElementById('btnCloseSidebar').addEventListener('click', () => {
+      document.body.classList.remove('sidebar-mobile-open');
+    });
+
+    document.getElementById('sidebarBackdrop').addEventListener('click', () => {
+      document.body.classList.remove('sidebar-mobile-open');
+    });
+
+    // =========================================================================
+    // ESTADO DE DATOS Y UTILIDADES DE FORMATO SEGURO
+    // =========================================================================
+    let listaInteracciones = [];
+    let toastTimer = null;
+
+    Chart.defaults.color = '#94a3b8';
+    Chart.defaults.font.family = "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif";
+    Chart.defaults.plugins.tooltip.backgroundColor = 'rgba(15, 23, 42, 0.96)';
+    Chart.defaults.plugins.tooltip.titleColor = '#f8fafc';
+    Chart.defaults.plugins.tooltip.bodyColor = '#e2e8f0';
+    Chart.defaults.plugins.tooltip.borderColor = 'rgba(148, 163, 184, 0.25)';
+    Chart.defaults.plugins.tooltip.borderWidth = 1;
+    Chart.defaults.plugins.tooltip.padding = 10;
+    Chart.defaults.plugins.tooltip.cornerRadius = 8;
+
+    const PALETA_TIPOS = {
+      mensaje:            { solid: '#38bdf8', bg: 'rgba(56, 189, 248, 0.18)', border: 'rgba(56, 189, 248, 0.45)', text: '#7dd3fc' },
+      comentario:         { solid: '#10b981', bg: 'rgba(16, 185, 129, 0.18)', border: 'rgba(16, 185, 129, 0.45)', text: '#6ee7b7' },
+      reaccion:           { solid: '#f43f5e', bg: 'rgba(244, 63, 94, 0.18)',  border: 'rgba(244, 63, 94, 0.45)',  text: '#fda4af' },
+      consulta:           { solid: '#f59e0b', bg: 'rgba(245, 158, 11, 0.18)', border: 'rgba(245, 158, 11, 0.45)', text: '#fcd34d' },
+      respuesta_encuesta: { solid: '#a78bfa', bg: 'rgba(167, 139, 250, 0.18)', border: 'rgba(167, 139, 250, 0.45)', text: '#ddd6fe' },
+      rsvp_evento:        { solid: '#2dd4bf', bg: 'rgba(45, 212, 191, 0.18)', border: 'rgba(45, 212, 191, 0.45)', text: '#99f6e4' }
+    };
+
+    const COLORES_RESPALDO = [
+      { solid: '#60a5fa', bg: 'rgba(96, 165, 250, 0.18)', border: 'rgba(96, 165, 250, 0.45)', text: '#bfdbfe' },
+      { solid: '#fb923c', bg: 'rgba(251, 146, 60, 0.18)', border: 'rgba(251, 146, 60, 0.45)', text: '#fed7aa' },
+      { solid: '#e879f9', bg: 'rgba(232, 121, 249, 0.18)', border: 'rgba(232, 121, 249, 0.45)', text: '#f5d0fe' },
+      { solid: '#a3e635', bg: 'rgba(163, 230, 53, 0.18)', border: 'rgba(163, 230, 53, 0.45)', text: '#d9f99d' },
+      { solid: '#22d3ee', bg: 'rgba(34, 211, 238, 0.18)', border: 'rgba(34, 211, 238, 0.45)', text: '#a5f3fc' }
+    ];
+
+    const FRANJAS_HORARIAS = [
+      { id: 0, corto: '00:00 – 03:59', nombre: 'Madrugada (00-04h)' },
+      { id: 1, corto: '04:00 – 07:59', nombre: 'Amanecer (04-08h)' },
+      { id: 2, corto: '08:00 – 11:59', nombre: 'Mañana (08-12h)' },
+      { id: 3, corto: '12:00 – 15:59', nombre: 'Mediodía (12-16h)' },
+      { id: 4, corto: '16:00 – 19:59', nombre: 'Tarde (16-20h)' },
+      { id: 5, corto: '20:00 – 23:59', nombre: 'Noche (20-24h)' }
+    ];
+
+    function escaparHTML(valor) {
+      if (valor === null || valor === undefined) return '';
+      return String(valor)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function normalizarTipo(tipoRaw) {
+      const limpio = String(tipoRaw || 'sin_tipo').trim().toLowerCase();
+      return limpio || 'sin_tipo';
+    }
+
+    function formatearEtiquetaTipo(tipoNorm) {
+      return tipoNorm.replace(/_/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
+    }
+
+    function obtenerEstiloTipo(tipoRaw) {
+      const clave = normalizarTipo(tipoRaw);
+      if (PALETA_TIPOS[clave]) return PALETA_TIPOS[clave];
+      let hash = 0;
+      for (let i = 0; i < clave.length; i++) {
+        hash = ((hash << 5) - hash) + clave.charCodeAt(i);
+        hash |= 0;
+      }
+      return COLORES_RESPALDO[Math.abs(hash) % COLORES_RESPALDO.length];
+    }
+
+    function obtenerFechaInteraccion(item) {
+      return item.fecha || item.timestamp || item.actualizado_en || null;
+    }
+
+    function animarPulsoElemento(idElemento) {
+      const el = document.getElementById(idElemento);
+      if (!el) return;
+      el.classList.remove('pulse-update');
+      void el.offsetWidth;
+      el.classList.add('pulse-update');
+    }
+
+    function mostrarNotificacion(mensaje, tipo) {
+      const toast = document.getElementById('toastNotificacion');
+      const toastTexto = document.getElementById('toastTexto');
+      const toastHora = document.getElementById('toastHora');
+
+      toastTexto.textContent = mensaje;
+      toastHora.textContent = new Date().toLocaleTimeString('es-MX', { hour12: false });
+      toast.className = `toast-banner ${tipo}`;
+      toast.style.display = 'flex';
+
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.style.display = 'none';
+      }, 5500);
+    }
+
+    // =========================================================================
+    // SECCIÓN 1: CARGA Y RENDERIZADO HISTÓRICO (TiDB CLOUD)
+    // =========================================================================
+    function inicializarGraficasHistoricas() {
+      const ctxAct = document.getElementById('chartHistActividad').getContext('2d');
+      chartHistActividad = new Chart(ctxAct, {
+        type: 'doughnut',
+        data: {
+          labels: ['Usuarios Activos', 'Usuarios Inactivos / Otros'],
+          datasets: [{
+            data: [0, 0],
+            backgroundColor: ['#10b981', '#334155'],
+            borderColor: ['#0f172a', '#0f172a'],
+            borderWidth: 3,
+            hoverOffset: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          cutout: '66%',
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: { boxWidth: 12, usePointStyle: true, padding: 16 }
+            },
+            tooltip: {
+              callbacks: {
+                label: (ctx) => {
+                  const total = ctx.dataset.data.reduce((a, b) => a + b, 0);
+                  const val = ctx.parsed || 0;
+                  const pct = total > 0 ? ((val / total) * 100).toFixed(2) : '0.00';
+                  return ` ${ctx.label}: ${val.toLocaleString('es-MX')} (${pct}%)`;
+                }
+              }
+            }
+          }
+        }
+      });
+
+      const ctxPriv = document.getElementById('chartHistPrivacidad').getContext('2d');
+      chartHistPrivacidad = new Chart(ctxPriv, {
+        type: 'doughnut',
+        data: {
+          labels: ['Con Consentimiento', 'Usuarios Anonimizados'],
+          datasets: [{
+            data: [0, 0],
+            backgroundColor: ['#38bdf8', '#a78bfa'],
+            borderColor: ['#0f172a', '#0f172a'],
+            borderWidth: 3,
+            hoverOffset: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          cutout: '66%',
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: { boxWidth: 12, usePointStyle: true, padding: 16 }
+            },
+            tooltip: {
+              callbacks: {
+                label: (ctx) => {
+                  const total = ctx.dataset.data.reduce((a, b) => a + b, 0);
+                  const val = ctx.parsed || 0;
+                  const pct = total > 0 ? ((val / total) * 100).toFixed(2) : '0.00';
+                  return ` ${ctx.label}: ${val.toLocaleString('es-MX')} (${pct}%)`;
+                }
+              }
+            }
+          }
+        }
+      });
+    }
+
+    async function cargarResumen() {
+      try {
+        const res = await fetch('/api/dashboard/resumen', {
+          headers: { 'Authorization': `Bearer ${token}` }
+        });
+
+        if (res.status === 401 || res.status === 403) {
+          localStorage.removeItem('token_c360');
+          localStorage.removeItem('admin_c360');
+          window.location.replace('/index.html');
+          return;
+        }
+
+        if (!res.ok) return;
+
+        const data = await res.json();
+        const d = data.datos || {};
+
+        const totalUsuarios = Number(d.total_usuarios) || 0;
+        const totalUbicaciones = Number(d.total_ubicaciones) || 0;
+        const usuariosActivos = Number(d.usuarios_activos) || 0;
+        const usuariosAnonimizados = Number(d.usuarios_anonimizados) || 0;
+
+        const usuariosInactivos = Math.max(0, totalUsuarios - usuariosActivos);
+        const usuariosConConsentimiento = Math.max(0, totalUsuarios - usuariosAnonimizados);
+
+        const tasaActividad = totalUsuarios > 0 ? (usuariosActivos / totalUsuarios) * 100 : 0;
+        const tasaAnonimizacion = totalUsuarios > 0 ? (usuariosAnonimizados / totalUsuarios) * 100 : 0;
+        const tasaUbicaciones = totalUsuarios > 0 ? (totalUbicaciones / totalUsuarios) * 100 : 0;
+
+        if (data.admin) {
+          document.getElementById('adminName').textContent = `👤 ${data.admin}`;
+        }
+
+        document.getElementById('badgePresetHist').textContent = totalUsuarios.toLocaleString('es-MX');
+        document.getElementById('sbStatusSql').textContent = 'Sincronizado';
+        document.getElementById('sbStatusSql').style.color = '#34d399';
+
+        document.getElementById('kpiUsuarios').textContent = totalUsuarios.toLocaleString('es-MX');
+        document.getElementById('kpiUbicaciones').textContent = totalUbicaciones.toLocaleString('es-MX');
+        document.getElementById('chipUbicaciones').textContent = `${tasaUbicaciones.toFixed(1)}% del total`;
+
+        document.getElementById('kpiActivos').textContent = usuariosActivos.toLocaleString('es-MX');
+        document.getElementById('tasaActividadBadge').textContent = `Tasa: ${tasaActividad.toFixed(2)}%`;
+        document.getElementById('tasaActividadSub').textContent = `(${tasaActividad.toFixed(2)}%)`;
+        document.getElementById('barActividad').style.width = `${Math.min(100, tasaActividad)}%`;
+
+        document.getElementById('kpiAnonimizados').textContent = usuariosAnonimizados.toLocaleString('es-MX');
+        document.getElementById('tasaAnonimizacionBadge').textContent = `Tasa: ${tasaAnonimizacion.toFixed(2)}%`;
+        document.getElementById('tasaAnonimizacionSub').textContent = `(${tasaAnonimizacion.toFixed(2)}%)`;
+        document.getElementById('barAnonimizacion').style.width = `${Math.min(100, tasaAnonimizacion)}%`;
+
+        document.getElementById('leyendaHistActivos').textContent =
+          `${usuariosActivos.toLocaleString('es-MX')} (${tasaActividad.toFixed(1)}%)`;
+        document.getElementById('leyendaHistInactivos').textContent =
+          `${usuariosInactivos.toLocaleString('es-MX')} (${(100 - tasaActividad).toFixed(1)}%)`;
+
+        const pctConsentimiento = totalUsuarios > 0 ? (usuariosConConsentimiento / totalUsuarios) * 100 : 0;
+        document.getElementById('leyendaHistConsentimiento').textContent =
+          `${usuariosConConsentimiento.toLocaleString('es-MX')} (${pctConsentimiento.toFixed(1)}%)`;
+        document.getElementById('leyendaHistAnonimizados').textContent =
+          `${usuariosAnonimizados.toLocaleString('es-MX')} (${tasaAnonimizacion.toFixed(1)}%)`;
+
+        const sinUsuarios = totalUsuarios === 0;
+        document.getElementById('emptyHistActividad').style.display = sinUsuarios ? 'flex' : 'none';
+        document.getElementById('emptyHistPrivacidad').style.display = sinUsuarios ? 'flex' : 'none';
+
+        chartHistActividad.data.datasets[0].data = [usuariosActivos, usuariosInactivos];
+        chartHistActividad.update();
+
+        chartHistPrivacidad.data.datasets[0].data = [usuariosConConsentimiento, usuariosAnonimizados];
+        chartHistPrivacidad.update();
+      } catch (err) {
+        console.error('Error cargando resumen histórico:', err);
+        document.getElementById('sbStatusSql').textContent = 'Error';
+        document.getElementById('sbStatusSql').style.color = '#f87171';
+      }
+    }
+
+    // =========================================================================
+    // SECCIÓN 2: GRÁFICAS, HEATMAP, KPIs Y TABLA EN TIEMPO REAL
+    // =========================================================================
+    function inicializarGraficasTiempoReal() {
+      const ctxBarras = document.getElementById('chartVivoBarras').getContext('2d');
+      chartVivoBarras = new Chart(ctxBarras, {
+        type: 'bar',
+        data: {
+          labels: [],
+          datasets: [{
+            label: 'Interacciones',
+            data: [],
+            backgroundColor: [],
+            borderColor: [],
+            borderWidth: 1.5,
+            borderRadius: 7,
+            maxBarThickness: 54
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          animation: { duration: 420 },
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                label: (ctx) => {
+                  const total = ctx.dataset.data.reduce((a, b) => a + b, 0);
+                  const val = ctx.parsed.y || 0;
+                  const pct = total > 0 ? ((val / total) * 100).toFixed(1) : '0.0';
+                  return ` Cantidad: ${val} registros (${pct}%)`;
+                }
+              }
+            }
+          },
+          scales: {
+            x: {
+              grid: { display: false },
+              ticks: { color: '#cbd5e1', font: { weight: '600' } }
+            },
+            y: {
+              beginAtZero: true,
+              ticks: { precision: 0, color: '#94a3b8' },
+              grid: { color: 'rgba(148, 163, 184, 0.1)' }
+            }
+          }
+        }
+      });
+
+      const ctxDona = document.getElementById('chartVivoDona').getContext('2d');
+      chartVivoDona = new Chart(ctxDona, {
+        type: 'doughnut',
+        data: {
+          labels: [],
+          datasets: [{
+            data: [],
+            backgroundColor: [],
+            borderColor: '#0f172a',
+            borderWidth: 2.5,
+            hoverOffset: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          cutout: '62%',
+          animation: { duration: 420 },
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: { boxWidth: 11, usePointStyle: true, padding: 14 }
+            },
+            tooltip: {
+              callbacks: {
+                label: (ctx) => {
+                  const total = ctx.dataset.data.reduce((a, b) => a + b, 0);
+                  const val = ctx.parsed || 0;
+                  const pct = total > 0 ? ((val / total) * 100).toFixed(2) : '0.00';
+                  return ` ${ctx.label}: ${val} (${pct}%)`;
+                }
+              }
+            }
+          }
+        }
+      });
+    }
+
+    function calcularIndiceFranja(item) {
+      const rawFecha = obtenerFechaInteraccion(item);
+      if (!rawFecha) return 0;
+      const fechaObj = new Date(rawFecha);
+      if (Number.isNaN(fechaObj.getTime())) return 0;
+      return Math.min(5, Math.max(0, Math.floor(fechaObj.getHours() / 4)));
+    }
+
+    function renderizarHeatmap(celdaDestacada = null) {
+      const contenedor = document.getElementById('heatmapContainer');
+
+      if (listaInteracciones.length === 0) {
+        contenedor.innerHTML = '<div class="empty-msg">No hay datos de actividad para construir el mapa de calor. Envía una interacción vía Postman para iniciar la matriz en vivo.</div>';
+        return;
+      }
+
+      const matrizPorTipo = new Map();
+      const totalesPorFranja = [0, 0, 0, 0, 0, 0];
+
+      for (const item of listaInteracciones) {
+        const tipo = normalizarTipo(item.tipo);
+        const franja = calcularIndiceFranja(item);
+
+        if (!matrizPorTipo.has(tipo)) {
+          matrizPorTipo.set(tipo, [0, 0, 0, 0, 0, 0]);
+        }
+        matrizPorTipo.get(tipo)[franja] += 1;
+        totalesPorFranja[franja] += 1;
+      }
+
+      const filasOrdenadas = Array.from(matrizPorTipo.entries())
+        .map(([tipo, celdas]) => ({
+          tipo,
+          celdas,
+          totalFila: celdas.reduce((a, b) => a + b, 0)
+        }))
+        .sort((a, b) => b.totalFila - a.totalFila);
+
+      let maxCelda = 0;
+      for (const fila of filasOrdenadas) {
+        for (const c of fila.celdas) {
+          if (c > maxCelda) maxCelda = c;
+        }
+      }
+      maxCelda = Math.max(1, maxCelda);
+
+      const N = listaInteracciones.length;
+
+      function nivelIntensidad(valor) {
+        if (valor === 0) return 'hm-lvl-0';
+        const ratio = valor / maxCelda;
+        if (ratio <= 0.25) return 'hm-lvl-1';
+        if (ratio <= 0.50) return 'hm-lvl-2';
+        if (ratio <= 0.75) return 'hm-lvl-3';
+        return 'hm-lvl-4';
+      }
+
+      const cabecerasFranjas = FRANJAS_HORARIAS.map(f =>
+        `<th title="${escaparHTML(f.nombre)}">${escaparHTML(f.corto)}</th>`
+      ).join('');
+
+      const htmlFilas = filasOrdenadas.map(fila => {
+        const estilo = obtenerEstiloTipo(fila.tipo);
+        const nombreTipo = escaparHTML(formatearEtiquetaTipo(fila.tipo));
+
+        const celdasHTML = fila.celdas.map((conteo, idxFranja) => {
+          const claseNivel = nivelIntensidad(conteo);
+          const pctGlobal = ((conteo / N) * 100).toFixed(1);
+          const esDestacada = celdaDestacada &&
+            celdaDestacada.tipo === fila.tipo &&
+            celdaDestacada.franja === idxFranja;
+          const claseFlash = esDestacada ? ' hm-active-flash' : '';
+          const tooltip = `${formatearEtiquetaTipo(fila.tipo)} · ${FRANJAS_HORARIAS[idxFranja].nombre}: ${conteo} interacciones (${pctGlobal}% del total)`;
+
+          return `
+            <td class="hm-cell ${claseNivel}${claseFlash}" title="${escaparHTML(tooltip)}">
+              <span class="hm-val">${conteo}</span>
+              <span class="hm-pct">${conteo > 0 ? pctGlobal + '%' : '—'}</span>
+            </td>
+          `;
+        }).join('');
+
+        return `
+          <tr>
+            <td>
+              <div class="heatmap-row-label">
+                <span class="dot" style="background:${estilo.solid};"></span>
+                <span>${nombreTipo}</span>
+              </div>
+            </td>
+            ${celdasHTML}
+            <td class="hm-total-cell">${fila.totalFila}</td>
+          </tr>
+        `;
+      }).join('');
+
+      const pieTotales = totalesPorFranja.map(totalF =>
+        `<td class="hm-total-cell">${totalF}</td>`
+      ).join('');
+
+      contenedor.innerHTML = `
+        <table class="heatmap-table">
+          <thead>
+            <tr>
+              <th class="row-header">Tipo de Interacción</th>
+              ${cabecerasFranjas}
+              <th>Total</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${htmlFilas}
+            <tr>
+              <td>
+                <div class="heatmap-row-label" style="color: var(--text-muted); font-size: 0.75rem; text-transform: uppercase;">
+                  Total por Franja
+                </div>
+              </td>
+              ${pieTotales}
+              <td class="hm-total-cell" style="background: rgba(56, 189, 248, 0.18); color: #f8fafc;">${N}</td>
+            </tr>
+          </tbody>
+        </table>
+      `;
+    }
+
+    function renderizarInteracciones(eventoFila = null) {
+      const tbody = document.getElementById('tablaInteracciones');
+      document.getElementById('totalInteracciones').textContent = listaInteracciones.length;
+
+      if (listaInteracciones.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="6" class="empty-msg">No hay interacciones registradas todavía. Envía un POST desde Postman para verla aparecer aquí en vivo.</td></tr>';
+        return;
+      }
+
+      tbody.innerHTML = listaInteracciones.map(item => {
+        const idStr = escaparHTML(item.id || item.id_interaccion || '--');
+        const usuarioStr = escaparHTML(item.id_usuario || '--');
+        const tipoNorm = normalizarTipo(item.tipo);
+        const estiloTipo = obtenerEstiloTipo(tipoNorm);
+        const etiquetaTipo = escaparHTML(item.tipo || '--');
+
+        const textoReal = item.comentario ?? item.texto;
+        const comentarioHTML = (textoReal !== null && textoReal !== undefined && String(textoReal).trim() !== '')
+          ? escaparHTML(textoReal)
+          : '<span class="comment-muted">--</span>';
+
+        const fechaRaw = obtenerFechaInteraccion(item);
+        const fechaFormateada = fechaRaw && !Number.isNaN(new Date(fechaRaw).getTime())
+          ? escaparHTML(new Date(fechaRaw).toLocaleString('es-MX'))
+          : '--';
+        const tagEditado = item.actualizado_en
+          ? '<span class="edited-tag" title="Actualizado vía PUT">editado</span>'
+          : '';
+
+        const origenRegistro = item.registrado_por
+          ? escaparHTML(item.registrado_por)
+          : (item.canal ? escaparHTML(`ETL · ${item.canal}`) : '--');
+
+        let claseAnimacion = '';
+        if (eventoFila && eventoFila.id === item.id) {
+          claseAnimacion = eventoFila.accion === 'creada' ? 'flash-creada' : 'flash-actualizada';
+        }
+
+        return `
+          <tr class="${claseAnimacion}">
+            <td><span class="id-code">${idStr}</span></td>
+            <td><span class="user-code">${usuarioStr}</span></td>
+            <td>
+              <span class="badge-tipo" style="background:${estiloTipo.bg}; color:${estiloTipo.text}; border-color:${estiloTipo.border};">
+                <span class="dot" style="background:${estiloTipo.solid}; width:6px; height:6px;"></span>
+                ${etiquetaTipo}
+              </span>
+            </td>
+            <td class="comment-cell">${comentarioHTML}</td>
+            <td class="date-cell">${fechaFormateada}${tagEditado}</td>
+            <td>${origenRegistro}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function actualizarAnaliticaTiempoReal(opciones = {}) {
+      const N = listaInteracciones.length;
+
+      const setUsuarios = new Set();
+      const conteoPorTipo = new Map();
+
+      for (const item of listaInteracciones) {
+        if (item.id_usuario && String(item.id_usuario).trim() !== '') {
+          setUsuarios.add(String(item.id_usuario).trim());
+        }
+        const t = normalizarTipo(item.tipo);
+        conteoPorTipo.set(t, (conteoPorTipo.get(t) || 0) + 1);
+      }
+
+      const U = setUsuarios.size;
+      const promedio = U > 0 ? (N / U).toFixed(2) : '0.00';
+
+      const entradasTipos = Array.from(conteoPorTipo.entries())
+        .sort((a, b) => b[1] - a[1]);
+
+      // Actualizar contador vivo en la barra lateral + KPIs
+      document.getElementById('badgePresetLive').textContent = N.toLocaleString('es-MX');
+      document.getElementById('liveKpiTotal').textContent = N.toLocaleString('es-MX');
+      document.getElementById('liveKpiUnicos').textContent = U.toLocaleString('es-MX');
+      document.getElementById('liveKpiPromedio').textContent = promedio;
+
+      if (N === 0 || entradasTipos.length === 0) {
+        document.getElementById('liveKpiModa').textContent = 'Sin datos';
+        document.getElementById('liveKpiModaPct').textContent = '0.0%';
+      } else {
+        const [tipoModa, freqModa] = entradasTipos[0];
+        const pctModa = ((freqModa / N) * 100).toFixed(1);
+        document.getElementById('liveKpiModa').textContent = formatearEtiquetaTipo(tipoModa);
+        document.getElementById('liveKpiModaPct').textContent = `${pctModa}%`;
+      }
+
+      if (opciones.animarKpis) {
+        animarPulsoElemento('liveKpiTotal');
+        animarPulsoElemento('liveKpiUnicos');
+        animarPulsoElemento('liveKpiPromedio');
+        animarPulsoElemento('liveKpiModa');
+      }
+
+      const etiquetas = entradasTipos.map(([t]) => formatearEtiquetaTipo(t));
+      const valores = entradasTipos.map(([, c]) => c);
+      const coloresFondo = entradasTipos.map(([t]) => obtenerEstiloTipo(t).solid + 'CC');
+      const coloresSolidos = entradasTipos.map(([t]) => obtenerEstiloTipo(t).solid);
+
+      const sinDatosVivos = N === 0;
+      document.getElementById('emptyVivoBarras').style.display = sinDatosVivos ? 'flex' : 'none';
+      document.getElementById('emptyVivoDona').style.display = sinDatosVivos ? 'flex' : 'none';
+
+      chartVivoBarras.data.labels = etiquetas;
+      chartVivoBarras.data.datasets[0].data = valores;
+      chartVivoBarras.data.datasets[0].backgroundColor = coloresFondo;
+      chartVivoBarras.data.datasets[0].borderColor = coloresSolidos;
+      chartVivoBarras.update();
+
+      chartVivoDona.data.labels = etiquetas;
+      chartVivoDona.data.datasets[0].data = valores;
+      chartVivoDona.data.datasets[0].backgroundColor = coloresSolidos;
+      chartVivoDona.update();
+
+      renderizarHeatmap(opciones.celdaHeatmap || null);
+      renderizarInteracciones(opciones.eventoFila || null);
+    }
+
+    async function cargarInteracciones() {
+      try {
+        const res = await fetch('/api/interacciones', {
+          headers: { 'Authorization': `Bearer ${token}` }
+        });
+
+        if (res.status === 401 || res.status === 403) {
+          localStorage.removeItem('token_c360');
+          localStorage.removeItem('admin_c360');
+          window.location.replace('/index.html');
+          return;
+        }
+
+        if (!res.ok) return;
+
+        const data = await res.json();
+        listaInteracciones = Array.isArray(data.datos) ? data.datos : [];
+        actualizarAnaliticaTiempoReal({ animarKpis: false });
+      } catch (err) {
+        console.error('Error cargando interacciones:', err);
+      }
+    }
+
+    // =========================================================================
+    // CONEXIÓN WEBSOCKET EN TIEMPO REAL (SOCKET.IO)
+    // =========================================================================
+    const socket = io();
+    const wsStatus = document.getElementById('wsStatus');
+    const sbStatusWs = document.getElementById('sbStatusWs');
+
+    socket.on('connect', () => {
+      wsStatus.textContent = '🟢 WebSocket Conectado';
+      wsStatus.className = 'ws-badge online';
+      sbStatusWs.textContent = 'En línea';
+      sbStatusWs.style.color = '#34d399';
+    });
+
+    socket.on('disconnect', () => {
+      wsStatus.textContent = '🔴 Desconectado';
+      wsStatus.className = 'ws-badge offline';
+      sbStatusWs.textContent = 'Desconectado';
+      sbStatusWs.style.color = '#f87171';
+    });
+
+    socket.on('connect_error', () => {
+      wsStatus.textContent = '🔴 Desconectado';
+      wsStatus.className = 'ws-badge offline';
+      sbStatusWs.textContent = 'Desconectado';
+      sbStatusWs.style.color = '#f87171';
+    });
+
+    socket.on('interaccion_creada', (nueva) => {
+      const idxExistente = listaInteracciones.findIndex(item => item.id === nueva.id);
+      if (idxExistente !== -1) {
+        listaInteracciones[idxExistente] = { ...listaInteracciones[idxExistente], ...nueva };
+      } else {
+        listaInteracciones.unshift(nueva);
+      }
+
+      actualizarAnaliticaTiempoReal({
+        animarKpis: true,
+        celdaHeatmap: {
+          tipo: normalizarTipo(nueva.tipo),
+          franja: calcularIndiceFranja(nueva)
+        },
+        eventoFila: { id: nueva.id, accion: 'creada' }
+      });
+
+      mostrarNotificacion(
+        `🟢 Nueva interacción creada en vivo (ID: ${nueva.id}) · Usuario: ${nueva.id_usuario} · Tipo: ${nueva.tipo}`,
+        'creada'
+      );
+    });
+
+    socket.on('interaccion_actualizada', (cambios) => {
+      const idx = listaInteracciones.findIndex(item => item.id === cambios.id);
+
+      if (idx !== -1) {
+        listaInteracciones[idx] = { ...listaInteracciones[idx], ...cambios };
+        actualizarAnaliticaTiempoReal({
+          animarKpis: true,
+          celdaHeatmap: {
+            tipo: normalizarTipo(listaInteracciones[idx].tipo),
+            franja: calcularIndiceFranja(listaInteracciones[idx])
+          },
+          eventoFila: { id: cambios.id, accion: 'actualizada' }
+        });
+      } else {
+        cargarInteracciones();
+      }
+
+      const detalleTipo = cambios.tipo ? ` · Nuevo tipo: ${cambios.tipo}` : '';
+      mostrarNotificacion(
+        `🟡 Interacción actualizada en vivo (ID: ${cambios.id})${detalleTipo}`,
+        'actualizada'
+      );
+    });
+
+    socket.on('interaccion_eliminada', ({ id }) => {
+      listaInteracciones = listaInteracciones.filter(item => item.id !== id);
+      actualizarAnaliticaTiempoReal({ animarKpis: true });
+      mostrarNotificacion(`🔴 Interacción eliminada en vivo (ID: ${id})`, 'eliminada');
+    });
+
+    // =========================================================================
+    // CIERRE DE SESIÓN (POST /api/auth/logout)
+    // =========================================================================
+    document.getElementById('btnLogout').addEventListener('click', async () => {
+      try {
+        await fetch('/api/auth/logout', {
+          method: 'POST',
+          headers: { 'Authorization': `Bearer ${token}` }
+        });
+      } finally {
+        localStorage.removeItem('token_c360');
+        localStorage.removeItem('admin_c360');
+        window.location.replace('/index.html');
+      }
+    });
+
+    // =========================================================================
+    // INICIALIZACIÓN DEL DASHBOARD
+    // =========================================================================
+    inicializarGraficasHistoricas();
+    inicializarGraficasTiempoReal();
+    aplicarEstadoLayout();
+    cargarResumen();
+    cargarInteracciones();
+  </script>
+</body>
+</html>
