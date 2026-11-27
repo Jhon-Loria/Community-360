@@ -1510,7 +1510,6 @@
           </div>
 
           <div class="header-controls">
-            <span id="wsStatus" class="ws-badge offline">🔴 Desconectado</span>
             <span id="adminName" class="admin-pill">👤 Verificando sesión...</span>
             <button id="btnLogout" class="btn-logout" type="button">Cerrar Sesión</button>
           </div>
@@ -2696,26 +2695,19 @@
     // CONEXIÓN WEBSOCKET EN TIEMPO REAL (SOCKET.IO)
     // =========================================================================
     const socket = io();
-    const wsStatus = document.getElementById('wsStatus');
     const sbStatusWs = document.getElementById('sbStatusWs');
 
     socket.on('connect', () => {
-      wsStatus.textContent = '🟢 WebSocket Conectado';
-      wsStatus.className = 'ws-badge online';
       sbStatusWs.textContent = 'En línea';
       sbStatusWs.style.color = '#34d399';
     });
 
     socket.on('disconnect', () => {
-      wsStatus.textContent = '🔴 Desconectado';
-      wsStatus.className = 'ws-badge offline';
       sbStatusWs.textContent = 'Desconectado';
       sbStatusWs.style.color = '#f87171';
     });
 
     socket.on('connect_error', () => {
-      wsStatus.textContent = '🔴 Desconectado';
-      wsStatus.className = 'ws-badge offline';
       sbStatusWs.textContent = 'Desconectado';
       sbStatusWs.style.color = '#f87171';
     });
